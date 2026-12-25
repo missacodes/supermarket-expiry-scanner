@@ -1,0 +1,20 @@
+# Keys
+.env
+.env.*
+
+# The photo set belongs to Seker and Ahn (KIST). Download it from them.
+Products-Real/
+
+# Working files made from that photo set, including the right answers and the locked half
+work/
+
+# Pictures the scanner makes
+pictures/
+
+# Computer clutter
+.idea/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+desktop.ini

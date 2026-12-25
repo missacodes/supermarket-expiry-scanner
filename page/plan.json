@@ -1,0 +1,114 @@
+{
+ "shelves": [
+  {
+   "name": "final_05",
+   "scans": "work/scans/final"
+  },
+  {
+   "name": "final_10",
+   "scans": "work/scans/final"
+  },
+  {
+   "name": "final_15",
+   "scans": "work/scans/final"
+  }
+ ],
+ "tests": {
+  "shelves": [
+   "final_01",
+   "final_02",
+   "final_03",
+   "final_04",
+   "final_05",
+   "final_06",
+   "final_07",
+   "final_08",
+   "final_09",
+   "final_10",
+   "final_11",
+   "final_12",
+   "final_13",
+   "final_14",
+   "final_15",
+   "final_16",
+   "final_17",
+   "final_18",
+   "final_19",
+   "final_20"
+  ],
+  "scans": "work/scans/final"
+ },
+ "timed": {
+  "file": "work/timed/real_20261225_004050.json",
+  "leave_out": ["final_09"]
+ },
+ "far": "far_01",
+ "pictures": {
+  "FRIDGE": {
+   "file": "work/real/real_1_mands.jpg",
+   "wide": 1700,
+   "quality": 72
+  },
+  "DATE": {
+   "file": "work/shelves/p4_03.jpg",
+   "crop": [2815, 4085, 3435, 4508],
+   "wide": 850,
+   "quality": 85
+  }
+ },
+ "words": {
+  "BEST": "This app finds out-of-date food from one photo of a shelf, and {past} of {out} old packs got past it.",
+  "TODAY": "1 November 2021",
+  "WORKS": "{red} red, {orange} orange, {green} green",
+  "WORKS_ON": "All {out} out-of-date packs, on {shelves} shelves the app had never seen",
+  "SCORE": "Before the test I set a score: no out-of-date pack shown green, and at least 9 in 10 packs the right colour. The first half passed. The second did not. {right} of {packs} packs got the right colour, and I wanted {needed}. The other {left} all came out orange, so staff would check them by hand.",
+  "TIME": "The scan isn't in that time. It takes about {scan} seconds a shelf on my laptop, so today the app only saves time if staff can do something else while it scans.",
+  "ALSO": "Before the final test I had 76 practice shelves, with blurred photos and half-hidden dates among them. None of their 219 out-of-date packs turned green either.",
+  "TOOLS": [
+    ["Out of date, shown green", "0 of 53", "0 of 53"],
+    ["Read right", "83", "84"],
+    ["Not sure, so orange", "16", "16"],
+    ["Read wrong", "1", "0"],
+    ["Seconds for one pack", "13", "3"],
+    ["Cost a day, for 100 shelves", "£0", "11p"]
+   ],
+   "SMALL": "{Past} of {out} out-of-date packs got past it. But {out} is a small number. In a bigger test, up to {atmost} in 100 could still get past it.",
+  "TESTED": "I made {shelves} shelves with {packs} packs, from photos I had locked away at the start. The app scanned each shelf once, and I changed nothing after that. Then I checked {eye_shelves} of those shelves by eye and {box_shelves} others with the boxes on, on a screen. I left out one more that I did by eye, because I stopped in the middle of it."
+ },
+ "today": "2021-11-01",
+ "blur": {
+  "p4_03": [
+   [2908, 3606, 2950, 4024]
+  ],
+  "p4_02": [
+   [474, 1694, 674, 1722]
+  ],
+  "p4_16": [
+   [2794, 1990, 3020, 2006]
+  ],
+  "fresh_01": [
+   [3185, 1240, 3270, 1288]
+  ],
+  "fresh_10": [
+   [1817, 4402, 1936, 4449]
+  ],
+  "fresh_13": [
+   [878, 4186, 948, 4223]
+  ],
+  "fresh_16": [
+   [3180, 1735, 3235, 1761],
+   [709, 3616, 838, 3666]
+  ],
+  "fresh_04": [
+   [1854, 3986, 1912, 3996]
+  ],
+  "final_14": [
+   [733, 1949, 895, 1992],
+   [1889, 1418, 1963, 1445]
+  ],
+  "final_19": [
+   [704, 1902, 814, 1929],
+   [1439, 4509, 1533, 4544]
+  ]
+ }
+}

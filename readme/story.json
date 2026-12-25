@@ -1,0 +1,16 @@
+{
+ "wide": 410, "high": 854, "beat": 70,
+ "start": "phone.camera(0, true)",
+ "steps": [
+  {"stay": 1000},
+  {"press": ".photo > .button", "play": 3920, "stay": 2300},
+  {"press": ".row[data-state=remove]", "stay": 1900},
+  {"press": ".pad > .button", "stay": 800},
+  {"press": ".row[data-state=remove]", "stay": 1100},
+  {"press": ".pad > .button", "stay": 800},
+  {"press": ".row[data-state=check]", "stay": 1500},
+  {"press": ".pair > .button", "stay": 800},
+  {"press": ".row[data-state=check]", "stay": 1500},
+  {"press": ".pair > .button:last-child", "stay": 2300}
+ ]
+}

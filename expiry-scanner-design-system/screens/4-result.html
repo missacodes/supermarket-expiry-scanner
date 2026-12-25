@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Screen 4, the result</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="../system/tokens.css">
+<link rel="stylesheet" href="../system/parts.css">
+<style>
+body { margin: 0; }
+/* One fixed phone, so this page matches its picture. The real app leaves this line out. */
+.app { width: 390px; --screen-height: 844px; --safe-top: 46px; --safe-bottom: 34px; }
+</style>
+</head>
+<body>
+<div class="app" data-theme="light">
+<main class="screen">
+<div class="photo">
+<img src="../pictures/shelf.png" alt="Two shelves with three packs on each">
+<a href="5-pack-remove.html" class="box" data-state="remove" aria-label="Take it off the shelf. Use by 12 March" style="left: 20px; top: 66px; width: 100px; height: 194px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5l17 17M20.5 3.5l-17 17"></path></svg></a>
+<button type="button" class="box" data-state="fine" aria-label="Fine. Use by 19 March" style="left: 145px; top: 100px; width: 100px; height: 158px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.8 12.6l6.2 6.2L21.2 5.8"></path></svg></button>
+<button type="button" class="box" data-state="fine" aria-label="Fine. Use by 21 March" style="left: 278px; top: 82px; width: 84px; height: 176px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.8 12.6l6.2 6.2L21.2 5.8"></path></svg></button>
+<button type="button" class="box" data-state="fine" aria-label="Fine. Use by 24 March" style="left: 17px; top: 348px; width: 104px; height: 132px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.8 12.6l6.2 6.2L21.2 5.8"></path></svg></button>
+<a href="5-pack-check.html" class="box" data-state="check" aria-label="Check it by hand. Date not visible" style="left: 138px; top: 363px; width: 114px; height: 119px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.6 7.9C5.6 4.2 8.3 2.2 12 2.2s6.4 2.1 6.4 5.5c0 4.7-6.4 4.5-6.4 8.7M12 18.6v5"></path></svg></a>
+<button type="button" class="box" data-state="remove" aria-label="Take it off the shelf. Use by 13 March" style="left: 266px; top: 318px; width: 110px; height: 164px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5l17 17M20.5 3.5l-17 17"></path></svg></button>
+</div>
+<div class="edge">
+<h1>Remove 2, check 1</h1>
+<p>Today: 14 March 2022</p>
+</div>
+<div class="list">
+<a href="5-pack-remove.html" class="row" data-state="remove">
+<span class="thumb"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5l17 17M20.5 3.5l-17 17"></path></svg><span class="crop"><img src="../pictures/shelf.png" alt="" style="left: -21.9px; top: -122.2px; width: 283.5px; height: 377.9px"></span></span>
+<span class="words"><b>Use by 12 March</b><span>Take it off the shelf</span></span>
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5L17 12l-8.5 8.5"></path></svg>
+</a>
+<button type="button" class="row" data-state="remove">
+<span class="thumb"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5l17 17M20.5 3.5l-17 17"></path></svg><span class="crop"><img src="../pictures/shelf.png" alt="" style="left: -179.5px; top: -249.9px; width: 253.3px; height: 337.7px"></span></span>
+<span class="words"><b>Use by 13 March</b><span>Take it off the shelf</span></span>
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5L17 12l-8.5 8.5"></path></svg>
+</button>
+<a href="5-pack-check.html" class="row" data-state="check">
+<span class="thumb"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.6 7.9C5.6 4.2 8.3 2.2 12 2.2s6.4 2.1 6.4 5.5c0 4.7-6.4 4.5-6.4 8.7M12 18.6v5"></path></svg><span class="crop"><img src="../pictures/shelf.png" alt="" style="left: -92.7px; top: -234.6px; width: 243.5px; height: 324.6px"></span></span>
+<span class="words"><b>Date not visible</b><span>Check it by hand</span></span>
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5L17 12l-8.5 8.5"></path></svg>
+</a>
+</div>
+</main>
+</div>
+</body>
+</html>

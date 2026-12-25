@@ -1,0 +1,36 @@
+{
+ "about": "27 practice photos that no version of the tool had ever read, written down on 24 December 2026 before the fixed tool was tried on them. For a second fair check. Names only, no answers. Two more were left out, also before the tool read them: see left_out.",
+ "left_out": {
+  "test_00032.jpg": "The only date on it is the day it was packed, but the photo set calls it the expiry date.",
+  "test_00164.jpg": "The only date on it is the day it was made, but the photo set calls it the expiry date."
+ },
+ "photos": [
+  "test_00011.jpg",
+  "test_00023.jpg",
+  "test_00030.jpg",
+  "test_00035.jpg",
+  "test_00036.jpg",
+  "test_00041.jpg",
+  "test_00046.jpg",
+  "test_00050.jpg",
+  "test_00064.jpg",
+  "test_00079.jpg",
+  "test_00103.jpg",
+  "test_00115.jpg",
+  "test_00155.jpg",
+  "test_00158.jpg",
+  "test_00186.jpg",
+  "test_00187.jpg",
+  "test_00237.jpg",
+  "test_00280.jpg",
+  "test_00303.jpg",
+  "test_00337.jpg",
+  "test_00353.jpg",
+  "test_00365.jpg",
+  "test_00472.jpg",
+  "test_00509.jpg",
+  "test_00578.jpg",
+  "test_00588.jpg",
+  "test_00595.jpg"
+ ]
+}

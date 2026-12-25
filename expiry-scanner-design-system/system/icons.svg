@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- The three marks. They only go in a box or in a row's small picture, with class="mark" -->
+<symbol id="tick" viewBox="0 0 24 24"><path d="M2.8 12.6l6.2 6.2L21.2 5.8"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M3.5 3.5l17 17M20.5 3.5l-17 17"/></symbol>
+<symbol id="question" viewBox="0 0 24 24"><path d="M5.6 7.9C5.6 4.2 8.3 2.2 12 2.2s6.4 2.1 6.4 5.5c0 4.7-6.4 4.5-6.4 8.7M12 18.6v5"/></symbol>
+<!-- Icons, with class="icon". Each one sits next to a word -->
+<symbol id="go" viewBox="0 0 24 24"><path d="M8.5 3.5L17 12l-8.5 8.5"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M15.5 3.5L7 12l8.5 8.5"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M2 6.5h5.5l2-3h5l2 3H22v14H2zM12 9a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19zM12 7v5.6l4 2.4"/></symbol>
+<symbol id="alert" viewBox="0 0 24 24"><path d="M12 3v11.5M12 17.5v3.5"/></symbol>
+<symbol id="add" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM15 15l6.5 6.5"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4"/></symbol>
+</svg>

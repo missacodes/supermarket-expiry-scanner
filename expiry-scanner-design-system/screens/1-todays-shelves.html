@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Screen 1, today's shelves</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="../system/tokens.css">
+<link rel="stylesheet" href="../system/parts.css">
+<style>
+body { margin: 0; }
+/* One fixed phone, so this page matches its picture. The real app leaves this line out. */
+.app { width: 390px; --screen-height: 844px; --safe-top: 46px; --safe-bottom: 34px; }
+</style>
+</head>
+<body>
+<div class="app" data-theme="light">
+<main class="screen">
+<div class="title">
+<h1>Today's shelves</h1>
+<p>14 March 2022</p>
+</div>
+<div class="list">
+<a href="2-camera.html" class="band" data-state="late">
+<span class="photo"><img src="../pictures/band1.png" alt=""></span>
+<span class="name"><span>Shelf 1</span><span>Late</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5L17 12l-8.5 8.5"></path></svg></span>
+</a>
+<button type="button" class="band" data-state="todo">
+<span class="photo"><img src="../pictures/band2.png" alt=""></span>
+<span class="name"><span>Shelf 2</span><span>To do</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5L17 12l-8.5 8.5"></path></svg></span>
+</button>
+<div class="band" data-state="done">
+<span class="photo" data-state="done"><img src="../pictures/band3.png" alt=""></span>
+<span class="name"><span>Shelf 3</span><span>Done</span></span>
+</div>
+</div>
+</main>
+</div>
+</body>
+</html>

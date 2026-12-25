@@ -1,0 +1,241 @@
+/* Supermarket Expiry Scanner: parts
+   Load tokens.css first. Then every screen is:
+
+   <div class="app" data-theme="light">     light or dark
+     <main class="screen"> ... </main>      the photo, the shelf edge, then a list or buttons
+   </div>
+
+   data-show="pressed" and data-show="focus" draw those states without anyone pressing anything. */
+
+.app { container: app / inline-size; font: var(--text-body); color: var(--ink); background: var(--page); -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; }
+.app, .app *, .app *::before, .app *::after { box-sizing: border-box; }
+.app :is(h1, h2, h3, p, ul, ol, li, figure) { margin: 0; padding: 0; }
+.app [hidden] { display: none !important; }
+.app :is(button, input) { margin: 0; font: inherit; color: inherit; }
+.app :is(button, a) { -webkit-tap-highlight-color: transparent; text-decoration: none; cursor: pointer; }
+.app :is(button, a, input):focus-visible, .app [data-show="focus"] { outline: 4px solid var(--ink); outline-offset: 3px; }
+
+/* ------------------------------------------------------------------ Screen: the photo, the shelf edge, then the rest
+   A short phone takes height from the photo, so two and a half rows always show. */
+.screen { position: relative; display: flex; flex-direction: column; width: 100%; height: var(--screen-height); overflow: hidden; background: var(--page); }
+.screen > .photo { flex: 0 1 auto; width: 100%; min-height: 0; aspect-ratio: var(--photo-shape); }
+.screen > .photo:is([data-live], [data-fill]) { flex: 1 1 0; aspect-ratio: auto; }
+.screen > .title { flex: none; padding: calc(var(--safe-top) + var(--space-12)) var(--space-16) var(--space-16); }
+.title > h1 { font: var(--text-title); }
+.title > p { font: var(--text-small); }
+.list { flex: 1 1 0; min-height: calc(var(--tap) * 2.5); padding-bottom: var(--safe-bottom); overflow-y: auto; scrollbar-width: none; }
+.pad { padding: var(--space-16); }
+.screen > .pad { flex: none; padding-bottom: max(var(--space-16), var(--safe-bottom)); }
+.pair { display: flex; gap: var(--space-12); }
+
+/* On a laptop the photo goes on the left and everything about it on the right.
+   A screen with no shelf edge stays one phone wide, in the middle. */
+@container app (min-width: 900px) {
+  .screen:has(> .edge) { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) 430px; }
+  .screen:has(> .edge) > .photo { grid-area: 1 / 1 / 3 / 2; height: 100%; aspect-ratio: auto; }
+  .screen:has(> .edge) > .edge { grid-area: 1 / 2; }
+  .screen:has(> .edge) > :not(.photo, .edge, .veil, .message) { grid-area: 2 / 2; align-self: start; max-height: 100%; }
+  .screen:not(:has(> .edge)) { width: 430px; margin: 0 auto; box-shadow: 0 0 0 1px var(--line); }
+}
+
+/* Icons: 24 grid, 3px line, square ends */
+.icon { flex: none; display: block; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 3; }
+
+/* ------------------------------------------------------------------ Box
+   data-state: fine, remove, check, removed
+   data-size: normal, tight (packs under 80px wide), tiny (under 48px) or close (a close-up)
+   data-corner: top-left, unless the date is there. Then top-right, bottom-left or bottom-right
+   placeBoxes() in photo.js works out the size, the corner and the place */
+.box {
+  --c: var(--box-fine); --l: var(--box-line-fine); --m: var(--mark-fine); --r: var(--corner);
+  position: absolute; isolation: isolate; display: block; padding: 0; border: 0; border-radius: var(--r); background: none;
+}
+.app .box { color: var(--box-mark); }
+.box[data-state="remove"] { --c: var(--box-remove); --l: var(--box-line-work); --m: var(--mark-work); }
+.box[data-state="check"] { --c: var(--box-check); --l: var(--box-line-work); --m: var(--mark-work); }
+.app .box[data-state="check"] { color: var(--box-mark-check); }
+.box[data-size="tight"] { --m: var(--mark-fine-tight); }
+.box[data-size="tight"]:is([data-state="remove"], [data-state="check"]) { --m: var(--mark-work-tight); }
+.box[data-size="tiny"] { --l: var(--box-line-fine-tiny); --m: var(--mark-fine-tiny); }
+.box[data-size="tiny"]:is([data-state="remove"], [data-state="check"]) { --l: var(--box-line-work-tiny); --m: var(--mark-work-tiny); }
+.box[data-size="close"] { --l: var(--box-line-close); --m: var(--mark-close); --r: var(--corner-close); }
+.box::before { content: ""; position: absolute; left: 0; top: 0; width: calc(var(--m) + 2px); height: calc(var(--m) + 2px); background: var(--box-edge); border-radius: var(--r) 0 calc(var(--r) + 2px) 0; }
+.box::after { content: ""; position: absolute; inset: 0; border: var(--l) solid var(--c); border-radius: var(--r); box-shadow: 0 0 0 2px var(--box-edge); pointer-events: none; }
+.box > .mark { position: absolute; z-index: 1; left: 0; top: 0; width: var(--m); height: var(--m); padding: calc(var(--m) * 0.19); background: var(--c); border-radius: var(--r) 0 var(--r) 0; }
+.mark { display: block; fill: none; stroke: currentColor; stroke-width: 5; }
+.box[data-corner$="right"]::before, .box[data-corner$="right"] > .mark { left: auto; right: 0; }
+.box[data-corner^="bottom"]::before, .box[data-corner^="bottom"] > .mark { top: auto; bottom: 0; }
+.box:is([data-corner="top-right"], [data-corner="bottom-left"])::before { border-radius: 0 var(--r) 0 calc(var(--r) + 2px); }
+.box:is([data-corner="top-right"], [data-corner="bottom-left"]) > .mark { border-radius: 0 var(--r) 0 var(--r); }
+.box[data-corner="bottom-left"]::before { border-radius: 0 calc(var(--r) + 2px) 0 var(--r); }
+.box[data-corner="bottom-right"]::before { border-radius: calc(var(--r) + 2px) 0 var(--r) 0; }
+.box:active, .box[data-show="pressed"] { background: var(--photo-pressed); }
+.app .box:focus-visible, .app .box[data-show="focus"] { outline: 4px solid var(--box-edge); outline-offset: 5px; }
+.app .box[data-state="removed"] { display: grid; place-items: center; background: var(--photo-gone); color: var(--box-mark); font: var(--text-small); font-weight: var(--weight-bold); }
+.app .box[data-state="removed"]:is([data-size="tight"], [data-size="tiny"]) { font-size: 0; } /* no room for the word, so the dark pack says it */
+.box[data-state="removed"]::before { display: none; }
+.box[data-state="removed"]::after { border: 2px solid var(--box-edge); box-shadow: none; }
+.box[data-new] { animation: snap var(--snap) var(--ease) both; }
+@keyframes snap { from { opacity: 0; transform: scale(1.14); } }
+
+/* ------------------------------------------------------------------ Shelf photo
+   Shows all of the picture, standing on the shelf edge.
+   data-live: the camera and the scan. The picture fills the screen, and what doesn't fit is cut off
+   data-fill: takes all the room that is left
+   data-state: done */
+.photo { position: relative; flex: none; overflow: hidden; background: var(--photo-empty); }
+.photo > :is(img, video) { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
+.photo[data-live] > :is(img, video) { object-fit: cover; object-position: 50% 50%; }
+.band > .photo > img { object-fit: cover; }
+.photo[data-state="done"]::after { content: ""; position: absolute; inset: 0; background: var(--photo-done); }
+.photo-label { position: absolute; left: var(--space-16); top: calc(var(--safe-top) + var(--space-12)); padding: 7px 14px 9px; border-radius: var(--corner); background: var(--page); color: var(--ink); font: var(--text-small); }
+.photo-label b { display: block; font: var(--text-button); }
+.photo > .button { position: absolute; left: var(--space-16); right: var(--space-16); bottom: max(var(--space-16), var(--safe-bottom)); width: auto; }
+.sweep { position: absolute; inset: 0; border-top: 4px solid var(--box-edge); background: var(--photo-dim); animation: sweep var(--sweep) linear both; }
+@keyframes sweep { from { transform: translateY(0); } to { transform: translateY(100%); } }
+
+/* ------------------------------------------------------------------ Shelf edge: the one line that matters, straight under the photo */
+.edge { flex: none; min-height: var(--edge); padding: 11px var(--space-16); background: var(--blue); color: var(--on-blue); }
+.edge > :first-child { font: var(--text-title); }
+.edge > :nth-child(2) { font: var(--text-small); }
+.edge[data-tone="broken"] { background: var(--block); color: var(--on-block); }
+:is(.edge, .list)[data-new] { animation: rise var(--slide) var(--ease) both; }
+@keyframes rise { from { transform: translateY(calc(var(--edge) + var(--tap) * 3)); } }
+
+/* ------------------------------------------------------------------ Pack row */
+.row { display: flex; align-items: center; gap: var(--space-12); flex: none; width: 100%; height: var(--tap); padding: 0 var(--space-16); border: 0; border-bottom: 1px solid var(--line); background: var(--page); text-align: left; }
+.app .row { color: var(--ink); }
+.row:last-child { border-bottom-color: transparent; }
+.row > .words { flex: 1; min-width: 0; }
+.row .words b { display: block; font: var(--text-strong); }
+.row .words span { display: block; font: var(--text-body); line-height: 25px; }
+.row > .icon { color: var(--blue-text); }
+.row:active, .row[data-show="pressed"] { background: var(--tray); }
+.app .row:focus-visible, .app .row[data-show="focus"] { outline-offset: -4px; }
+.thumb { --c: var(--box-remove); flex: none; display: flex; align-items: center; width: 92px; height: 66px; overflow: hidden; border-radius: var(--corner); background: var(--c); color: var(--box-mark); }
+.thumb > .mark { flex: none; width: 30px; height: 30px; padding: 4.5px; }
+.thumb > .crop { position: relative; flex: none; display: block; width: 58px; height: 58px; overflow: hidden; background: var(--photo-empty); }
+.thumb > .crop img { position: absolute; max-width: none; }
+.row[data-state="check"] .thumb { --c: var(--box-check); color: var(--box-mark-check); }
+.app .row[data-state="removed"] { color: var(--ink-quiet); cursor: default; }
+.row[data-state="removed"] .thumb { --c: var(--line-strong); }
+.row[data-state="removed"] .crop img { opacity: 0.35; }
+
+/* ------------------------------------------------------------------ Shelf band: a shelf on today's list */
+.band { position: relative; display: block; flex: none; width: 100%; padding: 0; border: 0; background: var(--page); text-align: left; }
+.app .band { color: var(--blue-text); }
+.band > .photo { display: block; width: 100%; height: 158px; }
+.band > .name { display: flex; align-items: center; gap: var(--space-12); height: 70px; padding: 0 var(--space-16); font: var(--text-button); }
+.band > .name > :first-child { flex: 1; }
+.band[data-state="late"] { background: var(--blue); }
+.app .band[data-state="late"] { color: var(--on-blue); }
+.app .band[data-state="done"] { color: var(--ink-quiet); }
+.band[data-state="done"] > .name > :last-child { font-weight: var(--weight-regular); }
+.band[data-state="todo"]:is(:active, [data-show="pressed"]) { background: var(--tray); }
+.band[data-state="late"]:is(:active, [data-show="pressed"]) { background: var(--blue-pressed); }
+.app .band:focus-visible, .app .band[data-show="focus"] { outline: 0; }
+.band:focus-visible::after, .band[data-show="focus"]::after { content: ""; position: absolute; inset: 0; border: 4px solid var(--ink); box-shadow: inset 0 0 0 3px var(--page); }
+
+/* ------------------------------------------------------------------ Buttons
+   data-kind: second (a line round it), link (a small underlined link)
+   data-size: scan (the Scan button), big */
+.button { display: flex; align-items: center; justify-content: center; gap: var(--space-12); width: 100%; min-height: var(--tap); padding: 0 var(--space-16); border: 0; border-radius: var(--corner); background: var(--blue); text-align: center; }
+.app .button { color: var(--on-blue); font: var(--text-button); }
+.button:active, .button[data-show="pressed"] { background: var(--blue-pressed); }
+.button[data-kind="second"] { background: var(--page); box-shadow: inset 0 0 0 3px var(--blue-text); }
+.app .button[data-kind="second"] { color: var(--blue-text); }
+.button[data-kind="second"]:active, .button[data-kind="second"][data-show="pressed"] { background: var(--tray); }
+.button[data-kind="link"] { display: inline-flex; width: auto; min-height: var(--tap-min); background: none; }
+.app .button[data-kind="link"] { color: var(--blue-text); font: var(--text-body); text-decoration: underline; text-underline-offset: 4px; }
+.app .button[data-kind="link"]:is(:active, [data-show="pressed"]) { background: var(--tray); color: var(--ink); }
+.button[data-size="big"] { min-height: var(--tap-big); }
+.app .button[data-size="big"] { font: var(--text-title); }
+.button[data-size="scan"] { min-height: var(--tap-big); box-shadow: 0 0 0 2px var(--box-edge); }
+.app .button[data-size="scan"] { font: var(--text-scan); }
+.app .button[data-size="scan"][aria-busy="true"] { font: var(--text-button); }
+.app .button[data-size="scan"]:focus-visible, .app .button[data-size="scan"][data-show="focus"] { outline: 4px solid var(--box-edge); outline-offset: 5px; }
+.app .button:disabled { background: var(--tray); box-shadow: none; color: var(--ink-quiet); cursor: default; }
+.button[aria-busy="true"] { background: var(--blue-pressed); }
+.pair > .button { flex: 1 1 auto; width: auto; }
+.app .pair > .button { font: var(--text-strong); }
+
+/* ------------------------------------------------------------------ Text box */
+.field { display: block; }
+.field > .name { display: block; margin-bottom: var(--space-8); font: var(--text-strong); }
+.field > input { display: block; width: 100%; height: var(--tap); padding: 0 var(--space-16); border: 3px solid var(--line-strong); border-radius: var(--corner); background: var(--page); outline: 0; }
+.app .field > input { font: var(--text-strong); font-weight: var(--weight-regular); }
+.field > input::placeholder { color: var(--ink-quiet); opacity: 1; }
+.app .field > input:focus, .app .field > input[data-show="focus"] { padding: 0 14px; border: 5px solid var(--blue-text); outline: 0; }
+.field > .help { display: flex; align-items: center; gap: var(--space-8); margin-top: var(--space-8); font: var(--text-small); color: var(--ink-quiet); }
+.field[data-state="broken"] > input { padding: 0 14px; border: 5px solid var(--ink); }
+.field[data-state="broken"] > .help { color: var(--ink); font-weight: var(--weight-bold); }
+.app .field > input:disabled { border-color: var(--tray); background: var(--tray); color: var(--ink-quiet); opacity: 1; }
+
+/* ------------------------------------------------------------------ Tabs: labels standing on the shelf edge */
+.tabs { display: flex; border-bottom: 5px solid var(--blue); }
+.tab { position: relative; flex: 1; min-height: var(--tap); padding: 0 var(--space-8); border: 0; border-radius: var(--corner) var(--corner) 0 0; background: none; }
+.app .tab { color: var(--blue-text); font: var(--text-strong); }
+.tab:active, .tab[data-show="pressed"] { background: var(--tray); }
+.tab[aria-selected="true"] { background: var(--blue); }
+.app .tab[aria-selected="true"] { color: var(--on-blue); }
+.app .tab:disabled { color: var(--ink-quiet); font-weight: var(--weight-regular); cursor: default; }
+.app .tab:focus-visible, .app .tab[data-show="focus"] { z-index: 1; }
+
+/* ------------------------------------------------------------------ Switch: says On or Off, so nobody has to know the colour */
+.switch { display: flex; align-items: center; gap: var(--space-16); width: 100%; min-height: var(--tap); padding: 0; border: 0; background: none; text-align: left; }
+.app .switch { font: var(--text-strong); }
+.switch > :first-child { flex: 1; }
+.switch > .track { position: relative; flex: none; display: flex; align-items: center; justify-content: flex-end; width: 104px; height: 52px; padding: 0 13px; border-radius: var(--corner); background: var(--page); box-shadow: inset 0 0 0 3px var(--line-strong); color: var(--ink); font: var(--text-body); font-weight: var(--weight-bold); }
+.switch > .track::before { content: ""; position: absolute; left: 7px; top: 7px; width: 38px; height: 38px; border-radius: 3px; background: var(--line-strong); }
+.switch > .track::after { content: "Off"; }
+.switch[aria-checked="true"] > .track { justify-content: flex-start; background: var(--blue); box-shadow: none; color: var(--on-blue); }
+.switch[aria-checked="true"] > .track::before { left: 59px; background: var(--on-blue); }
+.switch[aria-checked="true"] > .track::after { content: "On"; }
+.switch:is(:active, [data-show="pressed"]) > .track { background: var(--tray); }
+.switch[aria-checked="true"]:is(:active, [data-show="pressed"]) > .track { background: var(--blue-pressed); }
+.app .switch:disabled { color: var(--ink-quiet); cursor: default; }
+.switch:disabled > .track { background: var(--tray); box-shadow: none; color: var(--ink-quiet); }
+.switch:disabled > .track::before { background: var(--ink-quiet); }
+
+/* ------------------------------------------------------------------ Pop-up: comes up from the bottom, near the thumb */
+.veil { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: var(--space-16); padding-bottom: max(var(--space-16), var(--safe-bottom)); background: var(--veil); }
+.popup { width: 100%; padding: var(--space-24) var(--space-16) var(--space-16); border-radius: var(--corner); background: var(--page); color: var(--ink); }
+.popup[data-new] { animation: slide var(--slide) var(--ease) both; }
+@keyframes slide { from { transform: translateY(100%); } }
+.popup > h2 { font: var(--text-button); }
+.popup > p { margin: var(--space-8) 0 var(--space-24); }
+
+/* ------------------------------------------------------------------ Message */
+.message { display: flex; align-items: center; gap: var(--space-12); min-height: var(--tap); padding: var(--space-12) var(--space-16); border-radius: var(--corner); background: var(--block); color: var(--on-block); }
+.message > p { flex: 1; }
+.screen > .message { position: absolute; left: var(--space-16); right: var(--space-16); bottom: max(var(--space-16), var(--safe-bottom)); }
+.app .message > .button { flex: none; padding: 0; color: inherit; font-weight: var(--weight-bold); }
+
+/* ------------------------------------------------------------------ Table */
+.table { width: 100%; border-collapse: separate; border-spacing: 0; overflow: clip; }
+.table :is(th, td) { padding: 17px var(--space-12); border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; font: var(--text-body); }
+.table thead th { padding: var(--space-12); border-bottom: 5px solid var(--blue); font: var(--text-small); font-weight: var(--weight-bold); }
+.table tbody th { font: var(--text-strong); }
+.table :is(th, td).number { text-align: right; font-variant-numeric: tabular-nums; }
+.table tbody tr:last-child > * { border-bottom: 0; }
+.table tbody tr:hover > *, .table tbody tr[data-show="pressed"] > * { background: var(--tray); }
+
+/* ------------------------------------------------------------------ Steps: a rail that fills up */
+.steps { display: flex; list-style: none; }
+.steps > li { flex: 1; padding: var(--space-12) var(--space-8) 0 0; border-top: 5px solid var(--line); color: var(--ink-quiet); }
+.steps > li > b { display: grid; place-items: center; width: 36px; height: 36px; margin-bottom: var(--space-8); border-radius: var(--corner); box-shadow: inset 0 0 0 3px var(--line-strong); font: var(--text-body); font-weight: var(--weight-bold); }
+.steps > li[data-state="past"], .steps > li[aria-current] { border-top-color: var(--blue); color: var(--ink); }
+.steps > li[data-state="past"] > b { box-shadow: inset 0 0 0 3px var(--blue-text); color: var(--blue-text); }
+.steps > li[aria-current] { font-weight: var(--weight-bold); }
+.steps > li[aria-current] > b { background: var(--blue); box-shadow: none; color: var(--on-blue); }
+
+/* ------------------------------------------------------------------ Loading, empty, broken */
+.wait { display: block; border-radius: var(--corner); background: var(--tray); }
+.notice { flex: 1; display: flex; flex-direction: column; gap: var(--space-24); padding: var(--space-16); padding-bottom: max(var(--space-16), var(--safe-bottom)); }
+.notice > p { font: var(--text-strong); }
+.notice > .button { margin-top: auto; }
+
+/* When the phone is set to reduce movement, nothing moves */
+@media (prefers-reduced-motion: reduce) {
+  .box[data-new], .edge[data-new], .list[data-new], .popup[data-new], .sweep { animation: none; }
+}

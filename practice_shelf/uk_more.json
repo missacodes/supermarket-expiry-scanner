@@ -1,0 +1,3534 @@
+[
+ {
+  "name": "uk_09",
+  "rows": [
+   [
+    "test_00610",
+    "test_00007",
+    "test_00080"
+   ],
+   [
+    "test_00350",
+    "test_00618",
+    "test_00613"
+   ]
+  ],
+  "labels": {
+   "test_00610": {
+    "expiry": "2021-10-21",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a31.77 NOW 60p"
+     ],
+     [
+      "date",
+      "USE BY 21 OCT"
+     ],
+     [
+      "date",
+      "PACKED ON 17 OCT"
+     ],
+     [
+      "text",
+      "2 for \u00a35"
+     ]
+    ],
+    "dots": false,
+    "tall": 44,
+    "font": "Courier New Bold.ttf",
+    "left": true,
+    "turn": -1.4,
+    "blur": 0.94,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00007": {
+    "expiry": "2021-09-28",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "28 SEP"
+     ],
+     [
+      "text",
+      "0.641 kg   \u00a319.65/kg"
+     ]
+    ],
+    "dots": true,
+    "tall": 34,
+    "font": "Trebuchet MS Bold.ttf",
+    "left": false,
+    "turn": 4.0,
+    "blur": 1.24,
+    "paper": [
+     247,
+     246,
+     242
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00080": {
+    "expiry": "2021-10-18",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "DISPLAY UNTIL 17 OCT"
+     ],
+     [
+      "date",
+      "USE BY 18 OCT"
+     ],
+     [
+      "code",
+      "L209 8"
+     ],
+     [
+      "text",
+      "Freeze by date shown"
+     ]
+    ],
+    "dots": true,
+    "tall": 35,
+    "font": "Verdana Bold.ttf",
+    "left": false,
+    "turn": 1.1,
+    "blur": 1.0,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00350": {
+    "expiry": "2021-11-13",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "BEST BEFORE"
+     ],
+     [
+      "date",
+      "13 NOV"
+     ],
+     [
+      "code",
+      "18:46 B9"
+     ],
+     [
+      "text",
+      "2 for \u00a33"
+     ]
+    ],
+    "dots": false,
+    "tall": 23,
+    "font": "Arial Bold.ttf",
+    "left": true,
+    "turn": 0.6,
+    "blur": 0.73,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00618": {
+    "expiry": "2021-11-29",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Consume within 3 days of opening"
+     ],
+     [
+      "date",
+      "29 NOV"
+     ],
+     [
+      "code",
+      "E467"
+     ],
+     [
+      "text",
+      "Save 1/3"
+     ]
+    ],
+    "dots": false,
+    "tall": 44,
+    "font": "Arial Bold.ttf",
+    "left": true,
+    "turn": 90.9,
+    "blur": 1.2,
+    "paper": [
+     44,
+     129,
+     6
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00613": {
+    "expiry": "2021-12-05",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a35.26 NOW 37p"
+     ],
+     [
+      "date",
+      "USE BY: 05DEC"
+     ],
+     [
+      "date",
+      "Packed on: 27NOV"
+     ]
+    ],
+    "dots": false,
+    "tall": 40,
+    "font": "Courier New Bold.ttf",
+    "left": false,
+    "turn": -5.1,
+    "blur": 1.01,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_10",
+  "rows": [
+   [
+    "test_00090",
+    "test_00276",
+    "test_00336"
+   ],
+   [
+    "test_00519",
+    "test_00354",
+    "test_00139"
+   ]
+  ],
+  "labels": {
+   "test_00090": {
+    "expiry": "2021-12-09",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 09 DEC 21"
+     ],
+     [
+      "code",
+      "11:22 C9"
+     ],
+     [
+      "text",
+      "1.7% fat"
+     ]
+    ],
+    "dots": true,
+    "tall": 30,
+    "font": "Arial Bold.ttf",
+    "left": true,
+    "turn": 5.7,
+    "blur": 0.91,
+    "paper": [
+     247,
+     246,
+     242
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00276": {
+    "expiry": "2021-11-15",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a32.32 NOW 83p"
+     ],
+     [
+      "date",
+      "Use by 15 NOV"
+     ],
+     [
+      "code",
+      "05:07 B7"
+     ]
+    ],
+    "dots": false,
+    "tall": 27,
+    "font": "Verdana Bold.ttf",
+    "left": true,
+    "turn": -2.8,
+    "blur": 1.23,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00336": {
+    "expiry": "2021-09-23",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "Use by 23 SEP"
+     ]
+    ],
+    "dots": true,
+    "tall": 36,
+    "font": "DIN Condensed Bold.ttf",
+    "left": false,
+    "turn": 3.4,
+    "blur": 1.06,
+    "paper": [
+     247,
+     246,
+     242
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00519": {
+    "expiry": "2021-11-04",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep frozen at -18\u00b0C"
+     ],
+     [
+      "date",
+      "Use by 04 NOV"
+     ],
+     [
+      "code",
+      "19:55"
+     ],
+     [
+      "text",
+      "6 x 25g"
+     ]
+    ],
+    "dots": true,
+    "tall": 27,
+    "font": "Andale Mono.ttf",
+    "left": true,
+    "turn": 0.1,
+    "blur": 0.79,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00354": {
+    "expiry": "2021-09-21",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "BEST BEFORE"
+     ],
+     [
+      "date",
+      "21 Sep 00:26 P5"
+     ]
+    ],
+    "dots": false,
+    "tall": 36,
+    "font": "Arial Narrow Bold.ttf",
+    "left": false,
+    "turn": -1.4,
+    "blur": 1.26,
+    "paper": [
+     247,
+     246,
+     242
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00139": {
+    "expiry": "2021-10-06",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "06 OCT"
+     ]
+    ],
+    "dots": true,
+    "tall": 25,
+    "font": "Trebuchet MS Bold.ttf",
+    "left": true,
+    "turn": -5.6,
+    "blur": 0.8,
+    "paper": [
+     30,
+     40,
+     110
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_11",
+  "rows": [
+   [
+    "test_00663",
+    "test_00489",
+    "test_00586"
+   ],
+   [
+    "test_00358",
+    "test_00554",
+    "test_00443"
+   ]
+  ],
+  "labels": {
+   "test_00663": {
+    "expiry": "2021-12-11",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Once opened, use within 2 days"
+     ],
+     [
+      "date",
+      "Use by 11/12/2021"
+     ],
+     [
+      "code",
+      "B312"
+     ]
+    ],
+    "dots": true,
+    "tall": 33,
+    "font": "DIN Condensed Bold.ttf",
+    "left": true,
+    "turn": -5.6,
+    "blur": 0.74,
+    "paper": [
+     163,
+     163,
+     159
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00489": {
+    "expiry": "2021-11-12",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "12 NOV 21"
+     ],
+     [
+      "code",
+      "L322 1"
+     ]
+    ],
+    "dots": true,
+    "tall": 31,
+    "font": "Arial Bold.ttf",
+    "left": false,
+    "turn": 2.6,
+    "blur": 0.51,
+    "paper": [
+     227,
+     135,
+     42
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00586": {
+    "expiry": "2021-11-21",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Use by"
+     ],
+     [
+      "date",
+      "21 NOV 21 20:13 P9"
+     ]
+    ],
+    "dots": false,
+    "tall": 27,
+    "font": "Arial Bold.ttf",
+    "left": true,
+    "turn": 0.3,
+    "blur": 0.84,
+    "paper": [
+     247,
+     246,
+     242
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00358": {
+    "expiry": "2021-09-21",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a33.81 NOW 29p"
+     ],
+     [
+      "date",
+      "21 SEP"
+     ],
+     [
+      "code",
+      "L6584 22:42"
+     ],
+     [
+      "text",
+      "1.7% fat"
+     ]
+    ],
+    "dots": false,
+    "tall": 35,
+    "font": "Arial Bold.ttf",
+    "left": false,
+    "turn": 1.9,
+    "blur": 0.95,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00554": {
+    "expiry": "2021-11-22",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "BEST BEFORE"
+     ],
+     [
+      "date",
+      "22 NOV"
+     ]
+    ],
+    "dots": true,
+    "tall": 39,
+    "font": "DIN Condensed Bold.ttf",
+    "left": true,
+    "turn": -0.8,
+    "blur": 0.74,
+    "paper": [
+     247,
+     246,
+     242
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00443": {
+    "expiry": "2021-10-26",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 26 OCT"
+     ]
+    ],
+    "dots": false,
+    "tall": 44,
+    "font": "Arial Bold.ttf",
+    "left": false,
+    "turn": 1.4,
+    "blur": 1.26,
+    "paper": [
+     225,
+     222,
+     217
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_12",
+  "rows": [
+   [
+    "test_00263",
+    "test_00279",
+    "test_00291"
+   ],
+   [
+    "test_00383",
+    "test_00261",
+    "test_00510"
+   ]
+  ],
+  "labels": {
+   "test_00263": {
+    "expiry": "2021-10-06",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Use by"
+     ],
+     [
+      "date",
+      "06/10/2021"
+     ],
+     [
+      "text",
+      "2 for \u00a34"
+     ]
+    ],
+    "dots": true,
+    "tall": 36,
+    "font": "Arial Bold.ttf",
+    "left": false,
+    "turn": -3.5,
+    "blur": 1.11,
+    "paper": [
+     30,
+     40,
+     110
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00279": {
+    "expiry": "2021-12-08",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "BEST BEFORE 08 DEC"
+     ],
+     [
+      "code",
+      "D163"
+     ],
+     [
+      "text",
+      "6 x 25g"
+     ]
+    ],
+    "dots": false,
+    "tall": 38,
+    "font": "Tahoma Bold.ttf",
+    "left": true,
+    "turn": -3.2,
+    "blur": 0.55,
+    "paper": [
+     252,
+     252,
+     250
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00291": {
+    "expiry": "2021-12-14",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a32.48 NOW 32p"
+     ],
+     [
+      "text",
+      "BEST BEFORE"
+     ],
+     [
+      "date",
+      "14 DEC"
+     ],
+     [
+      "code",
+      "L8703 00:09"
+     ],
+     [
+      "text",
+      "446g   \u00a33.25"
+     ]
+    ],
+    "dots": false,
+    "tall": 28,
+    "font": "Arial.ttf",
+    "left": false,
+    "turn": 1.7,
+    "blur": 0.53,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00383": {
+    "expiry": "2021-11-19",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep below 5\u00b0C"
+     ],
+     [
+      "date",
+      "19 NOV 04:43"
+     ]
+    ],
+    "dots": false,
+    "tall": 33,
+    "font": "DIN Condensed Bold.ttf",
+    "left": true,
+    "turn": 5.0,
+    "blur": 1.2,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00261": {
+    "expiry": "2021-12-15",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 15 DECEMBER"
+     ],
+     [
+      "code",
+      "L2388 19:13"
+     ],
+     [
+      "text",
+      "1.136 litres   2 pints"
+     ]
+    ],
+    "dots": false,
+    "tall": 25,
+    "font": "Arial.ttf",
+    "left": true,
+    "turn": -4.1,
+    "blur": 0.93,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00510": {
+    "expiry": "2021-11-25",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "Use by 25 NOV"
+     ],
+     [
+      "code",
+      "16:02 B9"
+     ],
+     [
+      "text",
+      "0.231 kg   \u00a319.71/kg"
+     ]
+    ],
+    "dots": false,
+    "tall": 31,
+    "font": "Trebuchet MS Bold.ttf",
+    "left": true,
+    "turn": 3.3,
+    "blur": 0.99,
+    "paper": [
+     252,
+     252,
+     250
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_13",
+  "rows": [
+   [
+    "test_00638",
+    "test_00527",
+    "test_00199"
+   ],
+   [
+    "test_00503",
+    "test_00114",
+    "test_00492"
+   ]
+  ],
+  "labels": {
+   "test_00638": {
+    "expiry": "2021-11-07",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "07 NOV"
+     ],
+     [
+      "code",
+      "12:33 C4"
+     ]
+    ],
+    "dots": false,
+    "tall": 29,
+    "font": "Andale Mono.ttf",
+    "left": false,
+    "turn": 4.4,
+    "blur": 0.57,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00527": {
+    "expiry": "2021-09-26",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY: 26 SEP 00:03"
+     ]
+    ],
+    "dots": false,
+    "tall": 31,
+    "font": "Impact.ttf",
+    "left": true,
+    "turn": 3.0,
+    "blur": 1.1,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00199": {
+    "expiry": "2021-12-16",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "DISPLAY UNTIL 15 DEC"
+     ],
+     [
+      "text",
+      "USE BY:"
+     ],
+     [
+      "date",
+      "16 DEC"
+     ],
+     [
+      "code",
+      "L8866 20:35"
+     ]
+    ],
+    "dots": false,
+    "tall": 27,
+    "font": "Impact.ttf",
+    "left": false,
+    "turn": 5.8,
+    "blur": 1.11,
+    "paper": [
+     209,
+     179,
+     128
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00503": {
+    "expiry": "2021-10-23",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a33.32 NOW 34p"
+     ],
+     [
+      "date",
+      "23OCT"
+     ]
+    ],
+    "dots": false,
+    "tall": 43,
+    "font": "Impact.ttf",
+    "left": false,
+    "turn": 5.3,
+    "blur": 1.02,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00114": {
+    "expiry": "2021-12-01",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 01 DEC 2021"
+     ],
+     [
+      "code",
+      "L2262 01:09"
+     ]
+    ],
+    "dots": true,
+    "tall": 39,
+    "font": "DIN Condensed Bold.ttf",
+    "left": true,
+    "turn": 5.3,
+    "blur": 1.14,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00492": {
+    "expiry": "2021-12-14",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep frozen at -18\u00b0C"
+     ],
+     [
+      "date",
+      "14 DEC"
+     ],
+     [
+      "code",
+      "B528"
+     ],
+     [
+      "text",
+      "1.7% fat"
+     ]
+    ],
+    "dots": false,
+    "tall": 24,
+    "font": "Arial.ttf",
+    "left": true,
+    "turn": -2.6,
+    "blur": 0.78,
+    "paper": [
+     247,
+     246,
+     242
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_14",
+  "rows": [
+   [
+    "test_00344",
+    "test_00190",
+    "test_00043"
+   ],
+   [
+    "test_00464",
+    "test_00665",
+    "test_00170"
+   ]
+  ],
+  "labels": {
+   "test_00344": {
+    "expiry": "2021-11-04",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "KEEP REFRIGERATED"
+     ],
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "04 NOV 00:15"
+     ]
+    ],
+    "dots": true,
+    "tall": 23,
+    "font": "Arial Narrow Bold.ttf",
+    "left": true,
+    "turn": -1.7,
+    "blur": 0.6,
+    "paper": [
+     144,
+     117,
+     107
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00190": {
+    "expiry": "2021-11-19",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "19 NOV"
+     ],
+     [
+      "code",
+      "15:49 B6"
+     ]
+    ],
+    "dots": true,
+    "tall": 34,
+    "font": "Arial Bold.ttf",
+    "left": true,
+    "turn": 0.4,
+    "blur": 1.09,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00043": {
+    "expiry": "2021-11-28",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep below 5\u00b0C"
+     ],
+     [
+      "date",
+      "DISPLAY UNTIL 24 NOV 21"
+     ],
+     [
+      "date",
+      "BEST BEFORE 28 NOV 21"
+     ],
+     [
+      "code",
+      "L061 8"
+     ],
+     [
+      "text",
+      "1.7% fat"
+     ]
+    ],
+    "dots": false,
+    "tall": 22,
+    "font": "Arial Narrow Bold.ttf",
+    "left": true,
+    "turn": -0.0,
+    "blur": 0.85,
+    "paper": [
+     30,
+     40,
+     110
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00464": {
+    "expiry": "2021-10-14",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "14 OCT"
+     ]
+    ],
+    "dots": false,
+    "tall": 22,
+    "font": "Verdana Bold.ttf",
+    "left": true,
+    "turn": -2.5,
+    "blur": 0.6,
+    "paper": [
+     112,
+     0,
+     1
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00665": {
+    "expiry": "2021-11-23",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a34.42 NOW 79p"
+     ],
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "23 NOV 21"
+     ],
+     [
+      "code",
+      "G782"
+     ],
+     [
+      "text",
+      "0.695 kg   \u00a318.90/kg"
+     ]
+    ],
+    "dots": false,
+    "tall": 41,
+    "font": "Arial Bold.ttf",
+    "left": false,
+    "turn": -3.5,
+    "blur": 0.74,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00170": {
+    "expiry": "2021-11-25",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Once opened, use within 2 days"
+     ],
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "25 NOV L5 20:49"
+     ],
+     [
+      "text",
+      "0.288 kg   \u00a36.54/kg"
+     ]
+    ],
+    "dots": false,
+    "tall": 41,
+    "font": "Arial Bold.ttf",
+    "left": true,
+    "turn": 4.1,
+    "blur": 0.77,
+    "paper": [
+     180,
+     184,
+     185
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_15",
+  "rows": [
+   [
+    "test_00331",
+    "test_00650",
+    "test_00095"
+   ],
+   [
+    "test_00515",
+    "test_00397",
+    "test_00144"
+   ]
+  ],
+  "labels": {
+   "test_00331": {
+    "expiry": "2021-11-24",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep frozen at -18\u00b0C"
+     ],
+     [
+      "text",
+      "BEST BEFORE"
+     ],
+     [
+      "date",
+      "24 NOV"
+     ],
+     [
+      "code",
+      "14:12"
+     ],
+     [
+      "text",
+      "Save 1/3"
+     ]
+    ],
+    "dots": false,
+    "tall": 44,
+    "font": "Arial Narrow Bold.ttf",
+    "left": true,
+    "turn": 2.2,
+    "blur": 0.79,
+    "paper": [
+     252,
+     252,
+     250
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00650": {
+    "expiry": "2021-11-28",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY: 28 NOV"
+     ],
+     [
+      "text",
+      "2 for \u00a34"
+     ]
+    ],
+    "dots": false,
+    "tall": 37,
+    "font": "Impact.ttf",
+    "left": true,
+    "turn": 5.6,
+    "blur": 0.56,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00095": {
+    "expiry": "2021-11-11",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep below 5\u00b0C"
+     ],
+     [
+      "date",
+      "BEST BEFORE 11 NOV 21 07:56"
+     ],
+     [
+      "text",
+      "479g   \u00a34.25"
+     ]
+    ],
+    "dots": false,
+    "tall": 22,
+    "font": "Trebuchet MS Bold.ttf",
+    "left": false,
+    "turn": 1.9,
+    "blur": 1.09,
+    "paper": [
+     166,
+     165,
+     160
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00515": {
+    "expiry": "2021-10-21",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a34.31 NOW 67p"
+     ],
+     [
+      "text",
+      "Use by"
+     ],
+     [
+      "date",
+      "21 OCT"
+     ]
+    ],
+    "dots": false,
+    "tall": 26,
+    "font": "Impact.ttf",
+    "left": false,
+    "turn": -3.3,
+    "blur": 1.26,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00397": {
+    "expiry": "2021-11-22",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep below 5\u00b0C"
+     ],
+     [
+      "text",
+      "BBE"
+     ],
+     [
+      "date",
+      "22 Nov"
+     ],
+     [
+      "code",
+      "L5208 07:40"
+     ]
+    ],
+    "dots": true,
+    "tall": 43,
+    "font": "Arial Bold.ttf",
+    "left": true,
+    "turn": -1.1,
+    "blur": 0.62,
+    "paper": [
+     252,
+     252,
+     250
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00144": {
+    "expiry": "2021-10-10",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "BBE 10/10/21"
+     ],
+     [
+      "code",
+      "17:27 B7"
+     ]
+    ],
+    "dots": true,
+    "tall": 34,
+    "font": "Verdana Bold.ttf",
+    "left": false,
+    "turn": 1.8,
+    "blur": 1.14,
+    "paper": [
+     163,
+     150,
+     138
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_16",
+  "rows": [
+   [
+    "test_00592",
+    "test_00477",
+    "test_00664"
+   ],
+   [
+    "test_00072",
+    "test_00112",
+    "test_00010"
+   ]
+  ],
+  "labels": {
+   "test_00592": {
+    "expiry": "2021-11-09",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "09 NOV"
+     ],
+     [
+      "text",
+      "Serves 4   35-40 mins"
+     ]
+    ],
+    "dots": true,
+    "tall": 44,
+    "font": "Courier New Bold.ttf",
+    "left": true,
+    "turn": 5.9,
+    "blur": 0.66,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00477": {
+    "expiry": "2021-11-23",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a34.30 NOW 35p"
+     ],
+     [
+      "date",
+      "Use by 23NOV"
+     ],
+     [
+      "code",
+      "F205"
+     ]
+    ],
+    "dots": false,
+    "tall": 31,
+    "font": "Arial.ttf",
+    "left": true,
+    "turn": 4.0,
+    "blur": 1.12,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00664": {
+    "expiry": "2021-12-16",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "16 DEC 21"
+     ],
+     [
+      "code",
+      "05:06 D5"
+     ],
+     [
+      "text",
+      "Freeze by date shown"
+     ]
+    ],
+    "dots": true,
+    "tall": 44,
+    "font": "Trebuchet MS Bold.ttf",
+    "left": true,
+    "turn": 5.3,
+    "blur": 0.91,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00072": {
+    "expiry": "2021-12-02",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 02 DEC"
+     ],
+     [
+      "code",
+      "L1436 10:59"
+     ]
+    ],
+    "dots": false,
+    "tall": 29,
+    "font": "Arial Narrow Bold.ttf",
+    "left": false,
+    "turn": 5.3,
+    "blur": 0.68,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00112": {
+    "expiry": "2021-09-17",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "17 SEP"
+     ],
+     [
+      "code",
+      "A837"
+     ]
+    ],
+    "dots": false,
+    "tall": 38,
+    "font": "Verdana Bold.ttf",
+    "left": true,
+    "turn": 3.7,
+    "blur": 0.55,
+    "paper": [
+     252,
+     252,
+     250
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00010": {
+    "expiry": "2021-11-29",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep below 5\u00b0C"
+     ],
+     [
+      "date",
+      "29 NOV 2021 01:39"
+     ],
+     [
+      "text",
+      "1.136 litres   2 pints"
+     ]
+    ],
+    "dots": true,
+    "tall": 42,
+    "font": "Impact.ttf",
+    "left": false,
+    "turn": 95.3,
+    "blur": 0.64,
+    "paper": [
+     252,
+     252,
+     250
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_17",
+  "rows": [
+   [
+    "test_00140",
+    "test_00075",
+    "test_00138"
+   ],
+   [
+    "test_00357",
+    "test_00129",
+    "test_00603"
+   ]
+  ],
+  "labels": {
+   "test_00140": {
+    "expiry": "2021-10-30",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "30 OCT 21 02:12 P5"
+     ]
+    ],
+    "dots": true,
+    "tall": 35,
+    "font": "Andale Mono.ttf",
+    "left": false,
+    "turn": -2.7,
+    "blur": 1.26,
+    "paper": [
+     164,
+     20,
+     15
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00075": {
+    "expiry": "2021-11-13",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "BBE 13 NOV"
+     ],
+     [
+      "code",
+      "L7600 13:29"
+     ]
+    ],
+    "dots": true,
+    "tall": 26,
+    "font": "Trebuchet MS Bold.ttf",
+    "left": true,
+    "turn": 1.9,
+    "blur": 1.08,
+    "paper": [
+     208,
+     187,
+     153
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00138": {
+    "expiry": "2021-10-20",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Use by"
+     ],
+     [
+      "date",
+      "20/10/2021 L6 04:32"
+     ]
+    ],
+    "dots": false,
+    "tall": 28,
+    "font": "Arial Bold.ttf",
+    "left": true,
+    "turn": -2.3,
+    "blur": 0.99,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00357": {
+    "expiry": "2021-12-03",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 03/12/2021"
+     ],
+     [
+      "code",
+      "21:41 C9"
+     ],
+     [
+      "text",
+      "722g   \u00a33.75"
+     ]
+    ],
+    "dots": true,
+    "tall": 27,
+    "font": "Arial.ttf",
+    "left": true,
+    "turn": 1.4,
+    "blur": 0.73,
+    "paper": [
+     199,
+     127,
+     12
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00129": {
+    "expiry": "2021-12-05",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "05 DEC"
+     ]
+    ],
+    "dots": false,
+    "tall": 44,
+    "font": "Arial.ttf",
+    "left": true,
+    "turn": -5.7,
+    "blur": 0.6,
+    "paper": [
+     189,
+     188,
+     182
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00603": {
+    "expiry": "2021-12-11",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "11 Dec"
+     ],
+     [
+      "code",
+      "20:31"
+     ],
+     [
+      "text",
+      "2 for \u00a35"
+     ]
+    ],
+    "dots": true,
+    "tall": 39,
+    "font": "DIN Condensed Bold.ttf",
+    "left": false,
+    "turn": 5.1,
+    "blur": 1.26,
+    "paper": [
+     182,
+     48,
+     31
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_18",
+  "rows": [
+   [
+    "test_00577",
+    "test_00583",
+    "test_00392"
+   ],
+   [
+    "test_00490",
+    "test_00073",
+    "test_00091"
+   ]
+  ],
+  "labels": {
+   "test_00577": {
+    "expiry": "2021-10-29",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "29 OCT 2021 02:19 P1"
+     ],
+     [
+      "text",
+      "1.136 litres   2 pints"
+     ]
+    ],
+    "dots": false,
+    "tall": 37,
+    "font": "Arial Narrow Bold.ttf",
+    "left": true,
+    "turn": 5.4,
+    "blur": 0.67,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00583": {
+    "expiry": "2021-11-19",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "19/11/2021 L4 01:38"
+     ],
+     [
+      "text",
+      "1.7% fat"
+     ]
+    ],
+    "dots": false,
+    "tall": 36,
+    "font": "Verdana Bold.ttf",
+    "left": false,
+    "turn": -5.1,
+    "blur": 0.78,
+    "paper": [
+     226,
+     223,
+     213
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00392": {
+    "expiry": "2022-03-31",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a35.68 NOW 76p"
+     ],
+     [
+      "date",
+      "MAR 2022"
+     ],
+     [
+      "code",
+      "L5383 01:04"
+     ]
+    ],
+    "dots": false,
+    "tall": 38,
+    "font": "Courier New Bold.ttf",
+    "left": false,
+    "turn": 2.8,
+    "blur": 0.81,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00490": {
+    "expiry": "2021-10-01",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "01 OCT"
+     ]
+    ],
+    "dots": false,
+    "tall": 34,
+    "font": "Impact.ttf",
+    "left": true,
+    "turn": -1.9,
+    "blur": 0.53,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00073": {
+    "expiry": "2021-10-31",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "31 Oct"
+     ],
+     [
+      "code",
+      "L040 8"
+     ]
+    ],
+    "dots": true,
+    "tall": 38,
+    "font": "Tahoma Bold.ttf",
+    "left": true,
+    "turn": -4.9,
+    "blur": 0.94,
+    "paper": [
+     222,
+     192,
+     63
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00091": {
+    "expiry": "2021-12-02",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "KEEP REFRIGERATED"
+     ],
+     [
+      "date",
+      "BEST BEFORE 02 DEC"
+     ],
+     [
+      "code",
+      "E610"
+     ]
+    ],
+    "dots": true,
+    "tall": 40,
+    "font": "Arial.ttf",
+    "left": false,
+    "turn": 0.8,
+    "blur": 1.0,
+    "paper": [
+     252,
+     252,
+     250
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_19",
+  "rows": [
+   [
+    "test_00370",
+    "test_00567",
+    "test_00172"
+   ],
+   [
+    "test_00566",
+    "test_00207",
+    "test_00048"
+   ]
+  ],
+  "labels": {
+   "test_00370": {
+    "expiry": "2021-11-30",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "BEST BEFORE"
+     ],
+     [
+      "date",
+      "30 NOV"
+     ],
+     [
+      "code",
+      "09:41 D3"
+     ],
+     [
+      "text",
+      "UK GB 4021 EC"
+     ]
+    ],
+    "dots": true,
+    "tall": 44,
+    "font": "Impact.ttf",
+    "left": true,
+    "turn": 2.8,
+    "blur": 1.06,
+    "paper": [
+     219,
+     217,
+     212
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00567": {
+    "expiry": "2021-12-01",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Consume within 3 days of opening"
+     ],
+     [
+      "date",
+      "Packed on: 22 NOV"
+     ],
+     [
+      "text",
+      "Use by"
+     ],
+     [
+      "date",
+      "01 DEC"
+     ],
+     [
+      "text",
+      "UK GB 4021 EC"
+     ]
+    ],
+    "dots": false,
+    "tall": 41,
+    "font": "Tahoma Bold.ttf",
+    "left": true,
+    "turn": -2.7,
+    "blur": 0.56,
+    "paper": [
+     230,
+     164,
+     189
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00172": {
+    "expiry": "2021-12-09",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Consume within 3 days of opening"
+     ],
+     [
+      "date",
+      "BEST BEFORE 09 DEC"
+     ],
+     [
+      "code",
+      "L3524 06:43"
+     ]
+    ],
+    "dots": true,
+    "tall": 26,
+    "font": "Andale Mono.ttf",
+    "left": false,
+    "turn": 1.2,
+    "blur": 0.74,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00566": {
+    "expiry": "2021-11-16",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a35.14 NOW 22p"
+     ],
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "16 NOV"
+     ]
+    ],
+    "dots": false,
+    "tall": 26,
+    "font": "Andale Mono.ttf",
+    "left": false,
+    "turn": 2.5,
+    "blur": 0.63,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00207": {
+    "expiry": "2021-11-15",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 15 NOV 2021"
+     ],
+     [
+      "text",
+      "Freeze by date shown"
+     ]
+    ],
+    "dots": false,
+    "tall": 43,
+    "font": "Arial Narrow Bold.ttf",
+    "left": false,
+    "turn": -2.7,
+    "blur": 0.81,
+    "paper": [
+     204,
+     203,
+     197
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00048": {
+    "expiry": "2021-10-23",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Consume within 3 days of opening"
+     ],
+     [
+      "date",
+      "23 Oct"
+     ]
+    ],
+    "dots": true,
+    "tall": 33,
+    "font": "Arial.ttf",
+    "left": true,
+    "turn": -3.8,
+    "blur": 0.65,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_20",
+  "rows": [
+   [
+    "test_00594",
+    "test_00469",
+    "test_00479"
+   ],
+   [
+    "test_00473",
+    "test_00278",
+    "test_00412"
+   ]
+  ],
+  "labels": {
+   "test_00594": {
+    "expiry": "2021-10-12",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep frozen at -18\u00b0C"
+     ],
+     [
+      "date",
+      "BBE 12 OCT"
+     ],
+     [
+      "code",
+      "E973"
+     ],
+     [
+      "text",
+      "Serves 4   35-40 mins"
+     ]
+    ],
+    "dots": false,
+    "tall": 26,
+    "font": "Impact.ttf",
+    "left": true,
+    "turn": 4.8,
+    "blur": 0.72,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00469": {
+    "expiry": "2021-10-31",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Consume within 3 days of opening"
+     ],
+     [
+      "text",
+      "USE BY:"
+     ],
+     [
+      "date",
+      "31 OCT"
+     ],
+     [
+      "text",
+      "0.360 kg   \u00a316.46/kg"
+     ]
+    ],
+    "dots": false,
+    "tall": 25,
+    "font": "Andale Mono.ttf",
+    "left": false,
+    "turn": -1.4,
+    "blur": 1.29,
+    "paper": [
+     30,
+     40,
+     110
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00479": {
+    "expiry": "2021-10-22",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 22 OCT"
+     ],
+     [
+      "code",
+      "04:49"
+     ],
+     [
+      "text",
+      "1.136 litres   2 pints"
+     ]
+    ],
+    "dots": false,
+    "tall": 26,
+    "font": "Arial.ttf",
+    "left": false,
+    "turn": 0.0,
+    "blur": 1.05,
+    "paper": [
+     214,
+     216,
+     208
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00473": {
+    "expiry": "2021-10-25",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Once opened, use within 2 days"
+     ],
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "25 Oct"
+     ],
+     [
+      "code",
+      "L223 9"
+     ]
+    ],
+    "dots": false,
+    "tall": 30,
+    "font": "Andale Mono.ttf",
+    "left": true,
+    "turn": -3.8,
+    "blur": 0.83,
+    "paper": [
+     213,
+     212,
+     209
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00278": {
+    "expiry": "2021-11-30",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Consume within 3 days of opening"
+     ],
+     [
+      "date",
+      "30 NOV"
+     ],
+     [
+      "text",
+      "798g   \u00a39.50"
+     ]
+    ],
+    "dots": false,
+    "tall": 27,
+    "font": "Verdana Bold.ttf",
+    "left": false,
+    "turn": -1.2,
+    "blur": 1.15,
+    "paper": [
+     252,
+     252,
+     250
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00412": {
+    "expiry": "2021-11-05",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Once opened, use within 2 days"
+     ],
+     [
+      "date",
+      "05/11/2021"
+     ],
+     [
+      "text",
+      "Save 1/3"
+     ]
+    ],
+    "dots": false,
+    "tall": 38,
+    "font": "Andale Mono.ttf",
+    "left": false,
+    "turn": -1.8,
+    "blur": 1.06,
+    "paper": [
+     30,
+     40,
+     110
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_21",
+  "rows": [
+   [
+    "test_00590",
+    "test_00635",
+    "test_00602"
+   ],
+   [
+    "test_00058",
+    "test_00633",
+    "test_00486"
+   ]
+  ],
+  "labels": {
+   "test_00590": {
+    "expiry": "2021-11-13",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "BBE"
+     ],
+     [
+      "date",
+      "13 NOV"
+     ],
+     [
+      "date",
+      "Packed on: 07 NOV"
+     ],
+     [
+      "code",
+      "L9972 21:13"
+     ]
+    ],
+    "dots": true,
+    "tall": 24,
+    "font": "Arial Bold.ttf",
+    "left": true,
+    "turn": 1.0,
+    "blur": 0.5,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00635": {
+    "expiry": "2021-10-27",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 27 OCT"
+     ]
+    ],
+    "dots": true,
+    "tall": 38,
+    "font": "DIN Condensed Bold.ttf",
+    "left": false,
+    "turn": -2.6,
+    "blur": 0.97,
+    "paper": [
+     169,
+     153,
+     107
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00602": {
+    "expiry": "2021-09-19",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY: 19 SEP"
+     ],
+     [
+      "code",
+      "01:26 C4"
+     ],
+     [
+      "text",
+      "Serves 4   35-40 mins"
+     ]
+    ],
+    "dots": false,
+    "tall": 31,
+    "font": "Tahoma Bold.ttf",
+    "left": false,
+    "turn": 5.2,
+    "blur": 1.09,
+    "paper": [
+     235,
+     235,
+     230
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00058": {
+    "expiry": "2021-12-15",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "BBE 15/12/2021"
+     ],
+     [
+      "code",
+      "F808"
+     ],
+     [
+      "text",
+      "714g   \u00a32.25"
+     ]
+    ],
+    "dots": false,
+    "tall": 30,
+    "font": "Courier New Bold.ttf",
+    "left": false,
+    "turn": -2.5,
+    "blur": 0.54,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     92,
+     92,
+     98
+    ]
+   },
+   "test_00633": {
+    "expiry": "2021-12-11",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 11 DEC"
+     ],
+     [
+      "date",
+      "PACKED ON 06 DEC"
+     ],
+     [
+      "code",
+      "10:16"
+     ]
+    ],
+    "dots": false,
+    "tall": 22,
+    "font": "Impact.ttf",
+    "left": true,
+    "turn": 2.7,
+    "blur": 0.74,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00486": {
+    "expiry": "2021-12-12",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 12DEC"
+     ],
+     [
+      "code",
+      "E208"
+     ],
+     [
+      "text",
+      "1.7% fat"
+     ]
+    ],
+    "dots": false,
+    "tall": 39,
+    "font": "Impact.ttf",
+    "left": false,
+    "turn": 1.3,
+    "blur": 0.72,
+    "paper": [
+     30,
+     40,
+     110
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_22",
+  "rows": [
+   [
+    "test_00499",
+    "test_00377",
+    "test_00037"
+   ],
+   [
+    "test_00653",
+    "test_00166",
+    "test_00466"
+   ]
+  ],
+  "labels": {
+   "test_00499": {
+    "expiry": "2021-11-25",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Consume within 3 days of opening"
+     ],
+     [
+      "text",
+      "BBE"
+     ],
+     [
+      "date",
+      "25NOV"
+     ],
+     [
+      "text",
+      "0.662 kg   \u00a318.58/kg"
+     ]
+    ],
+    "dots": true,
+    "tall": 40,
+    "font": "DIN Condensed Bold.ttf",
+    "left": true,
+    "turn": 5.7,
+    "blur": 0.51,
+    "paper": [
+     30,
+     40,
+     110
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00377": {
+    "expiry": "2021-09-24",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep below 5\u00b0C"
+     ],
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "24/09/2021"
+     ],
+     [
+      "date",
+      "Packed on: 19/09/2021"
+     ],
+     [
+      "code",
+      "05:30"
+     ]
+    ],
+    "dots": true,
+    "tall": 42,
+    "font": "Arial.ttf",
+    "left": true,
+    "turn": -0.8,
+    "blur": 0.7,
+    "paper": [
+     153,
+     151,
+     154
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00037": {
+    "expiry": "2021-10-24",
+    "two ways": true,
+    "lines": [
+     [
+      "date",
+      "24/10/21"
+     ],
+     [
+      "code",
+      "11:41 C5"
+     ],
+     [
+      "text",
+      "UK GB 4021 EC"
+     ]
+    ],
+    "dots": false,
+    "tall": 26,
+    "font": "Impact.ttf",
+    "left": false,
+    "turn": 3.0,
+    "blur": 1.23,
+    "paper": [
+     139,
+     115,
+     27
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00653": {
+    "expiry": "2021-11-30",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "KEEP REFRIGERATED"
+     ],
+     [
+      "date",
+      "NOV 2021"
+     ]
+    ],
+    "dots": true,
+    "tall": 44,
+    "font": "DIN Condensed Bold.ttf",
+    "left": false,
+    "turn": -5.5,
+    "blur": 0.72,
+    "paper": [
+     247,
+     246,
+     242
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00166": {
+    "expiry": "2021-12-06",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "06 DEC"
+     ]
+    ],
+    "dots": false,
+    "tall": 28,
+    "font": "Courier New Bold.ttf",
+    "left": true,
+    "turn": 2.7,
+    "blur": 1.21,
+    "paper": [
+     195,
+     199,
+     201
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00466": {
+    "expiry": "2021-12-13",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "13 DEC"
+     ],
+     [
+      "code",
+      "E350"
+     ]
+    ],
+    "dots": true,
+    "tall": 23,
+    "font": "Tahoma Bold.ttf",
+    "left": false,
+    "turn": -4.8,
+    "blur": 1.24,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_23",
+  "rows": [
+   [
+    "test_00458",
+    "test_00308",
+    "test_00402"
+   ],
+   [
+    "test_00328",
+    "test_00192",
+    "test_00482"
+   ]
+  ],
+  "labels": {
+   "test_00458": {
+    "expiry": "2021-10-26",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 26 OCT"
+     ],
+     [
+      "text",
+      "6 x 25g"
+     ]
+    ],
+    "dots": false,
+    "tall": 23,
+    "font": "Arial Narrow Bold.ttf",
+    "left": false,
+    "turn": 4.7,
+    "blur": 0.9,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00308": {
+    "expiry": "2022-03-31",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "BBE"
+     ],
+     [
+      "date",
+      "MAR 2022"
+     ],
+     [
+      "text",
+      "1.136 litres   2 pints"
+     ]
+    ],
+    "dots": true,
+    "tall": 38,
+    "font": "Trebuchet MS Bold.ttf",
+    "left": false,
+    "turn": 87.1,
+    "blur": 1.22,
+    "paper": [
+     197,
+     190,
+     185
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00402": {
+    "expiry": "2021-11-23",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "23 NOV"
+     ],
+     [
+      "code",
+      "L5386 16:40"
+     ],
+     [
+      "text",
+      "UK GB 4021 EC"
+     ]
+    ],
+    "dots": false,
+    "tall": 32,
+    "font": "Tahoma Bold.ttf",
+    "left": false,
+    "turn": -4.2,
+    "blur": 0.99,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00328": {
+    "expiry": "2021-11-23",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "KEEP REFRIGERATED"
+     ],
+     [
+      "text",
+      "Use by"
+     ],
+     [
+      "date",
+      "23 NOV"
+     ],
+     [
+      "code",
+      "F589"
+     ],
+     [
+      "text",
+      "UK GB 4021 EC"
+     ]
+    ],
+    "dots": false,
+    "tall": 22,
+    "font": "Impact.ttf",
+    "left": false,
+    "turn": 3.8,
+    "blur": 1.26,
+    "paper": [
+     30,
+     40,
+     110
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00192": {
+    "expiry": "2021-10-05",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "REDUCED TO CLEAR"
+     ],
+     [
+      "text",
+      "WAS \u00a31.64 NOW 77p"
+     ],
+     [
+      "text",
+      "BBE"
+     ],
+     [
+      "date",
+      "05 OCT 21"
+     ],
+     [
+      "code",
+      "11:52"
+     ]
+    ],
+    "dots": false,
+    "tall": 37,
+    "font": "Arial Bold.ttf",
+    "left": false,
+    "turn": 2.9,
+    "blur": 1.08,
+    "paper": [
+     250,
+     222,
+     70
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00482": {
+    "expiry": "2021-11-30",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "30 NOV L4 02:20"
+     ]
+    ],
+    "dots": true,
+    "tall": 22,
+    "font": "Trebuchet MS Bold.ttf",
+    "left": true,
+    "turn": -4.2,
+    "blur": 0.94,
+    "paper": [
+     214,
+     214,
+     206
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   }
+  }
+ },
+ {
+  "name": "uk_24",
+  "rows": [
+   [
+    "test_00526",
+    "test_00645",
+    "test_00312"
+   ],
+   [
+    "test_00533",
+    "test_00626",
+    "test_00369"
+   ]
+  ],
+  "labels": {
+   "test_00526": {
+    "expiry": "2021-11-21",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY: 21 NOV"
+     ]
+    ],
+    "dots": true,
+    "tall": 22,
+    "font": "Andale Mono.ttf",
+    "left": false,
+    "turn": -2.0,
+    "blur": 0.93,
+    "paper": [
+     238,
+     236,
+     228
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00645": {
+    "expiry": "2021-12-04",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 04 DEC L7 12:37"
+     ]
+    ],
+    "dots": false,
+    "tall": 22,
+    "font": "DIN Condensed Bold.ttf",
+    "left": false,
+    "turn": 0.4,
+    "blur": 0.95,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00312": {
+    "expiry": "2021-12-06",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep frozen at -18\u00b0C"
+     ],
+     [
+      "date",
+      "DISPLAY UNTIL 03 DEC"
+     ],
+     [
+      "date",
+      "USE BY 06 DEC"
+     ],
+     [
+      "code",
+      "F721"
+     ]
+    ],
+    "dots": false,
+    "tall": 39,
+    "font": "Andale Mono.ttf",
+    "left": true,
+    "turn": -2.6,
+    "blur": 0.61,
+    "paper": [
+     226,
+     233,
+     240
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   },
+   "test_00533": {
+    "expiry": "2021-10-26",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "26 Oct"
+     ],
+     [
+      "code",
+      "L062 8"
+     ]
+    ],
+    "dots": true,
+    "tall": 44,
+    "font": "DIN Condensed Bold.ttf",
+    "left": true,
+    "turn": 3.4,
+    "blur": 1.26,
+    "paper": [
+     174,
+     36,
+     22
+    ],
+    "ink": [
+     246,
+     246,
+     240
+    ]
+   },
+   "test_00626": {
+    "expiry": "2021-11-14",
+    "two ways": false,
+    "lines": [
+     [
+      "date",
+      "USE BY 14 Nov"
+     ],
+     [
+      "code",
+      "L3052 11:09"
+     ],
+     [
+      "text",
+      "Serves 4   35-40 mins"
+     ]
+    ],
+    "dots": false,
+    "tall": 40,
+    "font": "Courier New Bold.ttf",
+    "left": true,
+    "turn": -2.0,
+    "blur": 1.2,
+    "paper": [
+     233,
+     153,
+     131
+    ],
+    "ink": [
+     38,
+     44,
+     92
+    ]
+   },
+   "test_00369": {
+    "expiry": "2021-11-30",
+    "two ways": false,
+    "lines": [
+     [
+      "text",
+      "Keep frozen at -18\u00b0C"
+     ],
+     [
+      "text",
+      "USE BY"
+     ],
+     [
+      "date",
+      "30 NOV"
+     ],
+     [
+      "code",
+      "03:23"
+     ],
+     [
+      "text",
+      "Save 1/3"
+     ]
+    ],
+    "dots": true,
+    "tall": 38,
+    "font": "Tahoma Bold.ttf",
+    "left": false,
+    "turn": 3.6,
+    "blur": 0.9,
+    "paper": [
+     181,
+     165,
+     126
+    ],
+    "ink": [
+     24,
+     24,
+     26
+    ]
+   }
+  }
+ }
+]

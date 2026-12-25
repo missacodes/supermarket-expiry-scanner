@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Screen 3, scanning</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="../system/tokens.css">
+<link rel="stylesheet" href="../system/parts.css">
+<style>
+body { margin: 0; }
+/* One fixed phone, so this page matches its picture. The real app leaves this line out. */
+.app { width: 390px; --screen-height: 844px; --safe-top: 46px; --safe-bottom: 34px; }
+/* The real app moves the line and the boxes once. This page repeats them. */
+.app .sweep{transform:translateY(420px);animation:line 5.4s linear infinite}
+@keyframes line{0%{transform:translateY(140px);opacity:1}58%{transform:translateY(664px);opacity:1}62%,97%{transform:translateY(844px);opacity:0}98%{transform:translateY(140px);opacity:0}100%{transform:translateY(140px);opacity:1}}
+.b1{animation:b1 5.4s linear infinite}@keyframes b1{0%,21%{opacity:0;transform:scale(1.14)}24%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+.b2{animation:b2 5.4s linear infinite}@keyframes b2{0%,25%{opacity:0;transform:scale(1.14)}28%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+.b3{animation:b3 5.4s linear infinite}@keyframes b3{0%,29%{opacity:0;transform:scale(1.14)}32%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+.b4{opacity:0;animation:b4 5.4s linear infinite}@keyframes b4{0%,44%{opacity:0;transform:scale(1.14)}47%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+.b5{opacity:0;animation:b5 5.4s linear infinite}@keyframes b5{0%,48%{opacity:0;transform:scale(1.14)}51%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+.b6{opacity:0;animation:b6 5.4s linear infinite}@keyframes b6{0%,52%{opacity:0;transform:scale(1.14)}55%,94%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@media (prefers-reduced-motion:reduce){.app .sweep,.b1,.b2,.b3,.b4,.b5,.b6{animation:none}}
+</style>
+</head>
+<body>
+<div class="app" data-theme="light">
+<main class="screen">
+<div class="photo" data-live>
+<img src="../pictures/scene.png" alt="The photo of the shelf">
+<div class="sweep"></div>
+<div role="img" class="box b1" data-state="remove" aria-label="Take it off the shelf. Use by 12 March" style="left: 20px; top: 172px; width: 100px; height: 194px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5l17 17M20.5 3.5l-17 17"></path></svg></div>
+<div role="img" class="box b2" data-state="fine" aria-label="Fine. Use by 19 March" style="left: 145px; top: 206px; width: 100px; height: 158px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.8 12.6l6.2 6.2L21.2 5.8"></path></svg></div>
+<div role="img" class="box b3" data-state="fine" aria-label="Fine. Use by 21 March" style="left: 278px; top: 188px; width: 84px; height: 176px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.8 12.6l6.2 6.2L21.2 5.8"></path></svg></div>
+<div role="img" class="box b4" data-state="fine" aria-label="Fine. Use by 24 March" style="left: 17px; top: 454px; width: 104px; height: 132px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.8 12.6l6.2 6.2L21.2 5.8"></path></svg></div>
+<div role="img" class="box b5" data-state="check" aria-label="Check it by hand. Date not visible" style="left: 138px; top: 469px; width: 114px; height: 119px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.6 7.9C5.6 4.2 8.3 2.2 12 2.2s6.4 2.1 6.4 5.5c0 4.7-6.4 4.5-6.4 8.7M12 18.6v5"></path></svg></div>
+<div role="img" class="box b6" data-state="remove" aria-label="Take it off the shelf. Use by 13 March" style="left: 266px; top: 424px; width: 110px; height: 164px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5l17 17M20.5 3.5l-17 17"></path></svg></div>
+<div class="photo-label"><b>Shelf 1</b>Today: 14 March 2022</div>
+<a href="4-result.html" class="button" data-size="scan" aria-busy="true">Reading the dates</a>
+</div>
+</main>
+</div>
+</body>
+</html>

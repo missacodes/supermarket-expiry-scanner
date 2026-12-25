@@ -1,0 +1,112 @@
+/* Supermarket Expiry Scanner: tokens
+   Every colour, text size, space, corner and movement, by name.
+   Change a value here and it changes everywhere. Never type a colour, a text size or a time by hand. */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Boxes only. The same in light and dark, because a box always sits on a photo. */
+  --box-fine: #1FA254;          /* the date is fine. Leave it */
+  --box-remove: #BE1019;        /* the date has passed. Take it off the shelf */
+  --box-check: #FFA31F;         /* the date isn't visible. Check it by hand */
+  --box-edge: #FFFFFF;          /* the 2px white edge round anything on a photo */
+  --box-mark: #FFFFFF;          /* tick and cross */
+  --box-mark-check: #0D1526;    /* question mark */
+
+  /* Photo */
+  --photo-empty: #2F3945;             /* behind a photo that hasn't loaded */
+  --photo-dim: rgba(13, 21, 38, 0.5);     /* the part the scan line hasn't reached */
+  --photo-pressed: rgba(255, 255, 255, 0.4); /* over a pack while it is pressed */
+  --photo-gone: rgba(13, 21, 38, 0.92);   /* over a pack that has been removed */
+  --photo-done: rgba(255, 255, 255, 0.62); /* over a shelf that is done */
+
+  /* Everything else */
+  --blue: #0A3FB5;              /* the one thing to press, and the shelf edge */
+  --blue-pressed: #072F8A;
+  --blue-text: #0A3FB5;         /* blue words, lines and arrows on the page */
+  --on-blue: #FFFFFF;
+  --page: #FFFFFF;
+  --tray: #EAF0F8;              /* a quiet area: off, loading, pressed row */
+  --ink: #0D1526;               /* words */
+  --ink-quiet: #445066;         /* words that matter less */
+  --line: #D3DAE6;              /* between rows */
+  --line-strong: #6F7C93;       /* round a text box or a switch */
+  --block: #0D1526;             /* messages, and anything that has gone wrong */
+  --on-block: #FFFFFF;
+  --veil: rgba(13, 21, 38, 0.6);  /* behind a pop-up */
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --photo-done: rgba(13, 21, 38, 0.62);
+  --blue: #2A60E4;
+  --blue-pressed: #1B49BE;
+  --blue-text: #A3BCFF;
+  --on-blue: #FFFFFF;
+  --page: #0D1526;
+  --tray: #1C2842;
+  --ink: #F3F6FB;
+  --ink-quiet: #B3BDD0;
+  --line: #2E3B58;
+  --line-strong: #8A97B0;
+  --block: #F3F6FB;
+  --on-block: #0D1526;
+  --veil: rgba(0, 0, 0, 0.7);
+}
+
+:root {
+  /* Text. One typeface, two weights, six sizes. Use as: font: var(--text-title) */
+  --font: "Sofia Sans", "Helvetica Neue", Arial, sans-serif;
+  --text-scan: 750 44px/44px var(--font);     /* the Scan button */
+  --text-title: 750 36px/40px var(--font);    /* "Remove 2, check 1" */
+  --text-button: 750 30px/34px var(--font);   /* buttons, shelf names, pop-up titles */
+  --text-strong: 750 24px/28px var(--font);   /* a date in a row, a reason, a label */
+  --text-body: 500 20px/26px var(--font);     /* what to do, and other sentences */
+  --text-small: 500 18px/24px var(--font);    /* today's date and help. Nothing is smaller */
+  --weight-regular: 500;
+  --weight-bold: 750;
+
+  /* Space, named by its size */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;     /* from the side of the screen */
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Sizes */
+  --photo-shape: 3 / 4; /* the shape a phone's photo is. 390 by 520 on a 390px phone */
+  --tap: 76px;          /* the height of a button, a row, a text box */
+  --tap-big: 100px;     /* the main button on a screen with one job */
+  --tap-min: 48px;      /* a small link's touch area. Nothing you press is smaller */
+  --edge: 86px;         /* the shelf edge */
+  --corner: 5px;        /* every corner */
+  --corner-close: 8px;  /* the box in a close-up */
+
+  /* The box */
+  --box-line-work: 5px;    /* red and orange: heavier, because there is work to do */
+  --box-line-fine: 3px;    /* green: lighter, because there isn't */
+  --box-gap: 3px;          /* air between a pack and its line, when there is room */
+  --mark-work: 36px;
+  --mark-fine: 28px;
+  --mark-work-tight: 32px; /* when packs are under 80px wide */
+  --mark-fine-tight: 24px;
+  --mark-work-tiny: 22px;  /* when packs are under 48px wide */
+  --mark-fine-tiny: 16px;
+  --box-line-work-tiny: 4px;
+  --box-line-fine-tiny: 2px;
+  --mark-close: 60px;      /* in a close-up */
+  --box-line-close: 7px;
+
+  /* The phone. It fills in the room its own clock and its bottom bar need. */
+  --screen-height: 100dvh;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* Movement. Only three things move. */
+  --snap: 130ms;        /* a box lands on its pack */
+  --slide: 240ms;       /* the shelf edge, list or pop-up comes up */
+  --sweep: 3000ms;      /* the scan line crosses the photo once */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}

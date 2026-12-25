@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The result, at any size</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="system/tokens.css">
+<link rel="stylesheet" href="system/parts.css">
+<style>
+body { margin: 0; }
+</style>
+</head>
+<body>
+<div class="app" data-theme="light">
+  <main class="screen">
+    <div class="photo"><img src="pictures/shelf.png" alt="Shelf 1"></div>
+    <div class="edge"><h1>Remove 2, check 1</h1><p>Today: 14 March 2022</p></div>
+    <div class="list"></div>
+  </main>
+</div>
+
+<script type="module">
+/* What the reader found in pictures/shelf.png, in that picture's own pixels. Pretend, like the packs. */
+const picture = { width: 1170, height: 1560 };
+const packs = [
+  { state: "remove", left: 84, top: 222, right: 336, bottom: 756, useBy: "12 March",
+    date: { left: 105, top: 630, right: 315, bottom: 696 } },
+  { state: "fine", left: 453, top: 318, right: 717, bottom: 756, useBy: "19 March",
+    date: { left: 480, top: 666, right: 690, bottom: 732 } },
+  { state: "fine", left: 852, top: 264, right: 1068, bottom: 756, useBy: "21 March",
+    date: { left: 855, top: 660, right: 1065, bottom: 726 } },
+  { state: "fine", left: 69, top: 1061, right: 345, bottom: 1422, useBy: "24 March",
+    date: { left: 108, top: 1320, right: 306, bottom: 1383 } },
+  { state: "check", left: 438, top: 1112, right: 732, bottom: 1422 },
+  { state: "remove", left: 822, top: 976, right: 1104, bottom: 1422, useBy: "13 March",
+    date: { left: 864, top: 1326, right: 1062, bottom: 1389 } },
+];
+
+/* Words and marks for each state */
+const MARKS = { fine: "M2.8 12.6l6.2 6.2L21.2 5.8", remove: "M3.5 3.5l17 17M20.5 3.5l-17 17", check: "M5.6 7.9C5.6 4.2 8.3 2.2 12 2.2s6.4 2.1 6.4 5.5c0 4.7-6.4 4.5-6.4 8.7M12 18.6v5" };
+const TO_DO = { fine: "Fine", remove: "Take it off the shelf", check: "Check it by hand" };
+const mark = (state) => `<svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="${MARKS[state]}"/></svg>`;
+const go = `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5L17 12l-8.5 8.5"/></svg>`;
+const when = (pack) => (pack.useBy ? `Use by ${pack.useBy}` : "Date not visible");
+const SIDES = ["left", "top", "width", "height"];
+const putAt = (element, place) => SIDES.forEach((side) => (element.style[side] = `${place[side]}px`));
+
+const photo = document.querySelector(".photo");
+const list = document.querySelector(".list");
+
+/* One box for each pack */
+const boxes = packs.map((pack) => {
+  const box = document.createElement("button");
+  box.type = "button";
+  box.className = "box";
+  box.dataset.state = pack.state;
+  box.setAttribute("aria-label", `${TO_DO[pack.state]}. ${when(pack)}`);
+  box.innerHTML = mark(pack.state);
+  photo.append(box);
+  return box;
+});
+
+/* One row for each pack to remove or check: red first, then orange */
+for (const state of ["remove", "check"]) {
+  for (const pack of packs.filter((p) => p.state === state)) {
+    const row = document.createElement("button");
+    row.type = "button";
+    row.className = "row";
+    row.dataset.state = state;
+    row.innerHTML = `<span class="thumb">${mark(state)}<span class="crop"><img src="pictures/shelf.png" alt=""></span></span>
+      <span class="words"><b>${when(pack)}</b><span>${TO_DO[state]}</span></span>${go}`;
+    putAt(row.querySelector("img"), smallPicture(pack, picture));
+    list.append(row);
+  }
+}
+
+/* Place the boxes now, and again whenever the photo changes size */
+new ResizeObserver(() => {
+  const space = { width: photo.clientWidth, height: photo.clientHeight };
+  placeBoxes(packs, picture, space).forEach((place, i) => {
+    boxes[i].hidden = place.hidden;
+    boxes[i].dataset.size = place.size;
+    boxes[i].dataset.corner = place.corner;
+    putAt(boxes[i], place);
+  });
+}).observe(photo);
+
+/* Light or dark, as the phone is set */
+const app = document.querySelector(".app");
+const dark = matchMedia("(prefers-color-scheme: dark)");
+const setTheme = () => (app.dataset.theme = dark.matches ? "dark" : "light");
+dark.addEventListener("change", setTheme);
+setTheme();
+
+/* ---------------------------------------------------------------- From system/photo.js
+   Copied here only so this page opens with a double click. The real app imports the file. */
+
+const AIR = 3;  // between a pack and its line, when there is room
+const EDGE = 2; // the white edge outside the line
+
+/* The line and the mark at each size. The same numbers as the box in tokens.css. Change both. */
+const SIZES = {
+  close: { fine: [7, 60], work: [7, 60] },
+  normal: { fine: [3, 28], work: [5, 36] },
+  tight: { fine: [3, 24], work: [5, 32] },
+  tiny: { fine: [2, 16], work: [4, 22] },
+};
+const lineAndMark = (size, state) => SIZES[size][state === "fine" ? "fine" : "work"];
+
+/* One size for the whole photo, set by the middle pack, so the marks match.
+   Only a pack too narrow for that size drops to a smaller one. */
+const ORDER = ["tiny", "tight", "normal"];
+const forPhoto = (width) => (width < 48 ? "tiny" : width < 80 ? "tight" : "normal");
+const forPack = (width) => (width < 40 ? "tiny" : width < 64 ? "tight" : "normal");
+const smaller = (a, b) => ORDER[Math.min(ORDER.indexOf(a), ORDER.indexOf(b))];
+const middle = (list) => [...list].sort((a, b) => a - b)[Math.floor(list.length / 2)];
+
+const overlap = (a1, a2, b1, b2) => Math.min(a2, b2) - Math.max(a1, b1);
+
+/* How a .photo shows its picture: all of it, standing on the shelf edge.
+   With data-live it fills the space instead, and what doesn't fit is cut off. */
+function fit(picture, space, live) {
+  const across = space.width / picture.width;
+  const down = space.height / picture.height;
+  const scale = live ? Math.max(across, down) : Math.min(across, down);
+  return {
+    scale,
+    left: (space.width - picture.width * scale) / 2,
+    top: (space.height - picture.height * scale) * (live ? 0.5 : 1),
+  };
+}
+
+const moved = (r, { scale, left, top }) => ({
+  left: r.left * scale + left,
+  top: r.top * scale + top,
+  right: r.right * scale + left,
+  bottom: r.bottom * scale + top,
+});
+
+/* The first corner where the mark doesn't touch the printed date, or the one that covers least of it. */
+function freeCorner(box, mark, date) {
+  const covered = (corner) => {
+    if (!date) return 0;
+    const x = corner.endsWith("left") ? box.left : box.right - mark;
+    const y = corner.startsWith("top") ? box.top : box.bottom - mark;
+    const w = overlap(x, x + mark, date.left, date.right);
+    const h = overlap(y, y + mark, date.top, date.bottom);
+    return w > 0 && h > 0 ? w * h : 0;
+  };
+  const corners = ["top-left", "top-right", "bottom-left", "bottom-right"];
+  return corners.reduce((best, next) => (covered(next) < covered(best) ? next : best));
+}
+
+/* A box for every pack, in the same order: [{ state, size, corner, left, top, width, height, hidden }]
+   live: true on the camera and the scan, where the picture fills the screen.
+   hidden: true when a pack is off the edge of the screen there. Don't draw that one. */
+function placeBoxes(packs, picture, space, live = false) {
+  if (!packs.length) return [];
+  const f = fit(picture, space, live);
+  const seen = packs.map((p) => ({ ...moved(p, f), state: p.state, date: p.date && moved(p.date, f) }));
+  const usual = forPhoto(middle(seen.map((p) => p.right - p.left)));
+
+  return seen.map((pack, i) => {
+    const size = smaller(usual, forPack(pack.right - pack.left));
+    const [line, mark] = lineAndMark(size, pack.state);
+
+    // The gap on each side: to the next pack, or twice the way to the edge of the photo.
+    const gap = {
+      left: 2 * pack.left,
+      right: 2 * (space.width - pack.right),
+      top: 2 * pack.top,
+      bottom: 2 * (space.height - pack.bottom),
+    };
+    seen.forEach((other, j) => {
+      if (i === j) return;
+      const side = overlap(pack.top, pack.bottom, other.top, other.bottom);
+      const above = overlap(pack.left, pack.right, other.left, other.right);
+      if (side > 0 && side >= above) {
+        if (other.left > pack.left) gap.right = Math.min(gap.right, other.left - pack.right);
+        else gap.left = Math.min(gap.left, pack.left - other.right);
+      } else if (above > 0) {
+        if (other.top > pack.top) gap.bottom = Math.min(gap.bottom, other.top - pack.bottom);
+        else gap.top = Math.min(gap.top, pack.top - other.bottom);
+      }
+    });
+
+    // Out by the line and its air when there is room, less when there isn't, inwards when packs touch.
+    const out = (g) => Math.min(line + AIR, g / 2 - EDGE);
+    const box = {
+      left: pack.left - out(gap.left),
+      top: pack.top - out(gap.top),
+      right: pack.right + out(gap.right),
+      bottom: pack.bottom + out(gap.bottom),
+    };
+    const width = box.right - box.left;
+    const height = box.bottom - box.top;
+    return {
+      state: pack.state,
+      size,
+      corner: freeCorner(box, mark, pack.date),
+      left: box.left,
+      top: box.top,
+      width,
+      height,
+      hidden: width < mark || height < mark,
+    };
+  });
+}
+
+/* The small square picture in a row. It shows the printed date and what is above it,
+   or the middle of the pack when there is no date.
+   Gives back left, top, width and height for the <img> inside .crop. */
+function smallPicture(pack, picture, size = 58) {
+  const width = pack.right - pack.left;
+  const height = pack.bottom - pack.top;
+  const side = Math.min(width, height) * 0.95;
+  const best = pack.date ? pack.date.bottom + side * 0.2 - side : (pack.top + pack.bottom - side) / 2;
+  const top = Math.min(Math.max(best, pack.top), pack.bottom - side);
+  const left = (pack.left + pack.right - side) / 2;
+  const scale = size / side;
+  return { left: -left * scale, top: -top * scale, width: picture.width * scale, height: picture.height * scale };
+}
+</script>
+</body>
+</html>

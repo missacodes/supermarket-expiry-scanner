@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Screen 5, one pack to check</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="../system/tokens.css">
+<link rel="stylesheet" href="../system/parts.css">
+<style>
+body { margin: 0; }
+/* One fixed phone, so this page matches its picture. The real app leaves this line out. */
+.app { width: 390px; --screen-height: 844px; --safe-top: 46px; --safe-bottom: 34px; }
+</style>
+</head>
+<body>
+<div class="app" data-theme="light">
+<main class="screen">
+<div class="photo">
+<img src="../pictures/pot.png" alt="The back of a pot, with no date in view">
+<div role="img" class="box" data-state="check" data-size="close" aria-label="Check it by hand. Date not visible" style="left: 24px; top: 98px; width: 342px; height: 360px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.6 7.9C5.6 4.2 8.3 2.2 12 2.2s6.4 2.1 6.4 5.5c0 4.7-6.4 4.5-6.4 8.7M12 18.6v5"></path></svg></div>
+</div>
+<div class="edge">
+<h1>Date not visible</h1>
+<p>Today: 14 March 2022</p>
+</div>
+<div class="pad">
+<p style="font: var(--text-strong); margin: 4px 0 16px">The camera can't see its date.</p>
+<div class="pair">
+<a href="6-done.html" class="button">It's fine</a>
+<a href="6-done.html" class="button">It's out of date</a>
+</div>
+<div style="text-align: center; margin-top: 8px"><button type="button" class="button" data-kind="link">This is wrong</button></div>
+</div>
+</main>
+</div>
+</body>
+</html>

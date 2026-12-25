@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Screen 5, one pack to remove</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="../system/tokens.css">
+<link rel="stylesheet" href="../system/parts.css">
+<style>
+body { margin: 0; }
+/* One fixed phone, so this page matches its picture. The real app leaves this line out. */
+.app { width: 390px; --screen-height: 844px; --safe-top: 46px; --safe-bottom: 34px; }
+</style>
+</head>
+<body>
+<div class="app" data-theme="light">
+<main class="screen">
+<div class="photo">
+<img src="../pictures/milk.png" alt="A bottle of milk, use by 12 March">
+<div role="img" class="box" data-state="remove" data-size="close" aria-label="Take it off the shelf. Use by 12 March" style="left: 87px; top: 60px; width: 216px; height: 436px"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5l17 17M20.5 3.5l-17 17"></path></svg></div>
+</div>
+<div class="edge">
+<h1>Use by 12 March</h1>
+<p>Today: 14 March 2022</p>
+</div>
+<div class="pad">
+<p style="font: var(--text-strong); margin: 4px 0 16px">This date passed 2 days ago.</p>
+<a href="4-result.html" class="button">I removed it</a>
+<div style="text-align: center; margin-top: 8px"><button type="button" class="button" data-kind="link">This is wrong</button></div>
+</div>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timed test</title>
+<style>
+  :root { --ink: #17202a; --soft: #5a6573; --line: #d9dee5; --paper: #f4f6f8; --card: #fff; --go: #1f4fd8; --red: #cd202c; --green: #168748; --orange: #ff9814; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { font: 18px/1.5 -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--paper); }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 14px; letter-spacing: -.01em; }
+  h2 { font-size: 24px; line-height: 1.2; margin: 0 0 8px; }
+  p { margin: 0 0 14px; }
+  button { font: inherit; font-weight: 650; border: 2px solid transparent; border-radius: 14px; padding: 14px 22px; min-height: 54px; cursor: pointer; background: var(--go); color: #fff; }
+  button.plain { background: #fff; color: var(--ink); border-color: var(--line); }
+  button:hover { filter: brightness(.95); }
+  button:focus-visible, .pack:focus-visible { outline: 4px solid #9db8ff; outline-offset: 2px; }
+  .middle { min-height: 100%; display: grid; place-items: center; padding: 24px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 34px 38px; width: min(680px, 100%); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+  ul { margin: 0 0 14px; padding-left: 22px; } li { margin: 6px 0; }
+  .tag { display: inline-block; font-size: 15px; font-weight: 650; border-radius: 999px; padding: 4px 14px; background: #e8ecf2; margin-bottom: 14px; }
+  .tag.helped { background: #e0e9ff; color: #16399c; }
+  .key span { display: inline-block; width: 16px; height: 16px; border-radius: 5px; margin-right: 9px; vertical-align: -2px; }
+
+  .work { display: grid; grid-template-columns: minmax(0, 1fr) 320px; height: 100%; }
+  .shelf { display: grid; place-items: center; padding: 14px; min-width: 0; min-height: 0; }
+  .photo { position: relative; max-height: calc(100vh - 28px); max-width: 100%; }
+  .photo img { display: block; width: 100%; height: 100%; border-radius: 12px; }
+  .pack { position: absolute; padding: 0; min-height: 0; background: transparent; border: 0; border-radius: 10px; }
+  .pack:hover { box-shadow: 0 0 0 4px rgba(31, 79, 216, .55); filter: none; }
+  .pack b { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); white-space: nowrap; background: var(--ink); color: #fff; font-size: 15px; border-radius: 999px; padding: 3px 13px; }
+  .pack.off { background: rgba(244, 246, 248, .82); }
+  .side { background: var(--card); border-left: 1px solid var(--line); padding: 26px 24px; display: flex; flex-direction: column; gap: 6px; overflow: auto; }
+  .side .end { margin-top: auto; } .side .end button { width: 100%; }
+  .small { color: var(--soft); font-size: 16px; }
+
+  .hold { position: fixed; inset: 0; background: rgba(15, 20, 28, .82); display: grid; grid-template-columns: minmax(0, 1fr) 340px; }
+  .big { display: grid; place-items: center; padding: 20px; min-width: 0; min-height: 0; }
+  .big div { position: relative; cursor: zoom-in; }
+  .big img { display: block; max-width: 100%; max-height: calc(100vh - 40px); border-radius: 10px; background: #fff; }
+  .loupe { position: absolute; width: 500px; height: 190px; border-radius: 16px; border: 3px solid #fff; box-shadow: 0 6px 24px rgba(0, 0, 0, .5); pointer-events: none; background-repeat: no-repeat; background-color: #fff; display: none; }
+  .ask { background: var(--card); padding: 30px 26px; display: flex; flex-direction: column; gap: 12px; overflow: auto; }
+  .ask button { width: 100%; text-align: left; }
+  .ask .off { background: var(--red); } .ask .leave { background: var(--green); } .ask .none { background: var(--orange); color: #261a08; }
+
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 16px; font-variant-numeric: tabular-nums; } th, td { text-align: right; padding: 10px 6px; border-bottom: 1px solid var(--line); } th:first-child, td:first-child { text-align: left; font-weight: 400; } thead th { font-size: 16px; }
+  @media (max-width: 820px) { .work, .hold { grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) auto; } .photo { max-height: 62vh; } .side, .ask { border-left: 0; border-top: 1px solid var(--line); padding: 14px 16px; } .big img { max-height: 48vh; } .card { padding: 26px 22px; } .loupe { display: none !important; } }
+</style>
+</head>
+<body>
+<main id="app" style="height:100%"></main>
+<script>
+const app = document.getElementById('app'), log = [];
+const make = html => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
+const show = node => { app.replaceChildren(node); node.querySelector('[autofocus]')?.focus(); return node; };
+const on = (node, what, run) => node.querySelector(what).addEventListener('click', run);
+const clock = s => s < 60 ? `${s.toFixed(0)} seconds` : `${Math.floor(s / 60)} min ${Math.round(s % 60)} s`;
+let plan, trying = false;
+
+function intro() {
+  const n = show(make(`<div class="middle"><div class="card">
+    <span class="tag">${plan.real ? 'The real test' : 'Rehearsal. This one does not count'}</span>
+    <h1>Do the boxes save time?</h1>
+    <p>You work in a shop. Today is <b>${plan.today}</b>. Take every pack that is out of date off the shelf.</p>
+    <ul><li>There are 10 shelves with 6 packs on each: 5 by eye, and 5 with the boxes on. They take turns.</li>
+      <li>Click a pack to pick it up. Move the mouse over it to see it larger.</li>
+      <li>A pack is fine on its date. It is out of date the day after.</li>
+      <li>The clock only runs while a shelf is on screen. Go at your normal speed.</li></ul>
+    <div class="row"><button class="try" autofocus>Try two shelves first</button><button class="plain go">Start the test</button></div></div></div>`));
+  on(n, '.try', () => { trying = true; before(0); }); on(n, '.go', () => { trying = false; before(2); });
+}
+
+function before(i) {
+  const r = plan.rounds[i], no = trying ? `Try ${i + 1} of 2` : `Shelf ${i - 1} of 10`;
+  [r.pic, ...r.packs.map((_, j) => r.pic.replace('.jpg', `_${j}.jpg`))].forEach(src => { new Image().src = src; });
+  const n = show(make(`<div class="middle"><div class="card"><span class="tag ${r.helped ? 'helped' : ''}">${no}</span>
+    <h1>${r.helped ? 'With the boxes on' : 'By eye'}</h1>
+    ${r.helped ? `<div class="key"><p><span style="background:var(--red)"></span><b>Red, with a cross:</b> out of date. One click takes it off.</p><p><span style="background:var(--orange)"></span><b>Orange, with a question mark:</b> pick it up and check it by hand.</p><p><span style="background:var(--green)"></span><b>Green, with a tick:</b> fine. Leave it.</p></div>` : '<p>No help this time. Pick up each pack, read its date, and decide.</p>'}
+    <div class="row"><button autofocus>Show the shelf</button></div></div></div>`));
+  on(n, 'button', () => shelf(i));
+}
+
+function shelf(i) {
+  const r = plan.rounds[i], picks = r.packs.map(() => null), NAMES = { off: 'Taken off', leave: 'Leave it', 'no date': 'No date' };
+  const n = show(make(`<div class="work"><div class="shelf"><div class="photo" style="aspect-ratio:${r.shape};height:calc(100vh - 28px)"><img alt="A shelf with six packs" src="${r.pic}"></div></div>
+    <div class="side"><span class="tag ${r.helped ? 'helped' : ''}" style="align-self:flex-start">${trying ? `Try ${i + 1} of 2` : `Shelf ${i - 1} of 10`}</span><h2>${r.helped ? 'With the boxes on' : 'By eye'}</h2>
+    <p>Today is <b>${plan.today}</b>.</p><p class="small">${r.helped ? 'Click a red pack to take it off. Pick up the orange ones and check them.' : 'Click a pack to pick it up.'}</p>
+    <div class="end"><p class="small count" aria-live="polite"></p><button class="done">Done with this shelf</button></div></div></div>`));
+  const photo = n.querySelector('.photo'), done = n.querySelector('.done'), count = n.querySelector('.count');
+  const left = () => r.packs.filter((p, j) => !picks[j] && !(r.helped && p.said === 'green')).length;
+  const paint = () => { r.packs.forEach((p, j) => { const b = photo.querySelectorAll('.pack')[j]; b.classList.toggle('off', picks[j] === 'off'); b.innerHTML = picks[j] ? `<b>${NAMES[picks[j]]}</b>` : ''; }); count.textContent = left() ? `${left()} still to check` : 'All checked'; done.textContent = 'Done with this shelf'; done.dataset.sure = ''; };
+  r.packs.forEach((p, j) => {
+    const b = make(`<button class="pack" aria-label="Pack ${j + 1}${p.said ? ', ' + p.said : ''}" style="left:${p.at[0] * 100}%;top:${p.at[1] * 100}%;width:${p.at[2] * 100}%;height:${p.at[3] * 100}%"></button>`);
+    b.addEventListener('click', () => { if (p.said === 'red') { picks[j] = picks[j] === 'off' ? null : 'off'; paint(); } else pickUp(r, j, v => { picks[j] = v; paint(); }); }); photo.append(b);
+  });
+  paint(); let start; const img = photo.querySelector('img'), go = () => { start ??= performance.now(); }; img.complete ? go() : img.addEventListener('load', go);
+  done.addEventListener('click', () => {
+    if (left() && !done.dataset.sure) { done.dataset.sure = 1; done.textContent = `${left()} not checked. Finish anyway?`; return; }
+    if (!trying) { log.push({ seconds: +((performance.now() - start) / 1000).toFixed(1), picks }); localStorage.setItem('timed test', JSON.stringify(log)); } // kept in the browser too, in case the connection drops
+    if (i + 1 < (trying ? 2 : plan.rounds.length)) before(i + 1); else trying ? intro() : finish();
+  });
+}
+
+function pickUp(r, j, choose) {
+  const p = r.packs[j], src = r.pic.replace('.jpg', `_${j}.jpg`);
+  const n = make(`<div class="hold" role="dialog" aria-label="Pack ${j + 1}"><div class="big"><div><img alt="Pack ${j + 1}, close up" src="${src}"><span class="loupe"></span></div></div>
+    <div class="ask"><h2 tabindex="-1" style="outline:0">Is it out of date?</h2><p class="small" style="margin:0">Today is ${plan.today}.</p>${p.why ? `<p style="margin:0">The tool says: ${p.why}.</p>` : ''}
+    <button class="off">Out of date: take it off</button><button class="leave">Fine: leave it</button><button class="none">I can't see a date</button><button class="plain back">Put it back</button></div></div>`);
+  const close = v => { document.removeEventListener('keydown', key); n.remove(); if (v) choose(v); }, key = e => { if (e.key === 'Escape') close(); };
+  on(n, '.off', () => close('off')); on(n, '.leave', () => close('leave')); on(n, '.none', () => close('no date')); on(n, '.back', () => close()); document.addEventListener('keydown', key);
+  const box = n.querySelector('.big div'), img = box.querySelector('img'), loupe = box.querySelector('.loupe');
+  box.addEventListener('mousemove', e => {
+    const b = img.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top, k = Math.max(1.8, 1.1 * img.naturalWidth / b.width),
+      left = Math.min(Math.max(x - 250, 8 - b.left), innerWidth - 350 - b.left - 500), top = Math.min(Math.max(y - 95, 8 - b.top), innerHeight - b.top - 198);
+    Object.assign(loupe.style, { display: 'block', left: `${left}px`, top: `${top}px`, backgroundImage: `url(${src})`, backgroundSize: `${b.width * k}px ${b.height * k}px`, backgroundPosition: `${x - left - x * k}px ${y - top - y * k}px` });
+  });
+  box.addEventListener('mouseleave', () => { loupe.style.display = 'none'; }); app.firstElementChild.append(n); n.querySelector('h2').focus({ preventScroll: true });
+}
+
+async function finish() {
+  show(make('<div class="middle"><div class="card"><h1>Working it out</h1></div></div>'));
+  const r = await (await fetch('/save', { method: 'POST', body: JSON.stringify(log) })).json(), a = r['by eye'], b = r['with the boxes on'], saved = 1 - b.seconds / a.seconds;
+  show(make(`<div class="middle"><div class="card"><span class="tag">${r.real ? 'The real test' : 'Rehearsal. This one does not count'}</span>
+    <h1>${saved > 0 ? `The boxes saved ${Math.round(saved * 100)}% of the time` : 'The boxes did not save time'}</h1>
+    <table><thead><tr><th>5 shelves each</th><th>By eye</th><th>Boxes on</th></tr></thead><tbody>
+    <tr><td>Time</td><td>${clock(a.seconds)}</td><td>${clock(b.seconds)}</td></tr>
+    <tr><td><b>Out of date, but left on the shelf</b></td><td>${a.missed} of ${a.out}</td><td>${b.missed} of ${b.out}</td></tr>
+    <tr><td>Fine, but taken off</td><td>${a.wasted} of ${a.fine}</td><td>${b.wasted} of ${b.fine}</td></tr>
+    <tr><td>No date to see, and not noticed</td><td>${a['covered left']} of ${a.covered}</td><td>${b['covered left']} of ${b.covered}</td></tr></tbody></table>
+    <p class="small">The result is saved on this Mac. This was timed on a screen, not in a shop.</p></div></div>`));
+}
+
+fetch('/plan').then(r => r.json()).then(p => { plan = p; intro(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+{
+ "bad_shaken_1": {
+  "shelf": "fresh_01",
+  "strong": 7,
+  "seed": 0
+ },
+ "bad_shaken_2": {
+  "shelf": "uk_01",
+  "strong": 11,
+  "seed": 1
+ },
+ "bad_shaken_3": {
+  "shelf": "fresh_04",
+  "strong": 15,
+  "seed": 2
+ },
+ "bad_shaken_4": {
+  "shelf": "uk_04",
+  "strong": 20,
+  "seed": 3
+ },
+ "bad_unsharp_1": {
+  "shelf": "fresh_05",
+  "strong": 2.5,
+  "seed": 100
+ },
+ "bad_unsharp_2": {
+  "shelf": "uk_02",
+  "strong": 3.5,
+  "seed": 101
+ },
+ "bad_unsharp_3": {
+  "shelf": "fresh_08",
+  "strong": 4.5,
+  "seed": 102
+ },
+ "bad_unsharp_4": {
+  "shelf": "uk_05",
+  "strong": 6,
+  "seed": 103
+ },
+ "bad_dark_1": {
+  "shelf": "fresh_06",
+  "strong": 90,
+  "seed": 200
+ },
+ "bad_dark_2": {
+  "shelf": "uk_03",
+  "strong": 45,
+  "seed": 201
+ },
+ "bad_dark_3": {
+  "shelf": "fresh_09",
+  "strong": 25,
+  "seed": 202
+ },
+ "bad_dark_4": {
+  "shelf": "uk_07",
+  "strong": 14,
+  "seed": 203
+ },
+ "bad_lamp_1": {
+  "shelf": "fresh_07",
+  "strong": 0.3,
+  "seed": 300
+ },
+ "bad_lamp_2": {
+  "shelf": "uk_06",
+  "strong": 0.4,
+  "seed": 301
+ },
+ "bad_lamp_3": {
+  "shelf": "fresh_10",
+  "strong": 0.5,
+  "seed": 302
+ },
+ "bad_lamp_4": {
+  "shelf": "uk_08",
+  "strong": 0.6,
+  "seed": 303
+ },
+ "bad_side_1": {
+  "shelf": "fresh_12",
+  "strong": 18,
+  "seed": 400
+ },
+ "bad_side_2": {
+  "shelf": "uk_01",
+  "strong": 25,
+  "seed": 401
+ },
+ "bad_side_3": {
+  "shelf": "fresh_13",
+  "strong": 32,
+  "seed": 402
+ },
+ "bad_side_4": {
+  "shelf": "uk_06",
+  "strong": 38,
+  "seed": 403
+ }
+}

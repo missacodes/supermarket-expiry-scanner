@@ -1,0 +1,94 @@
+/* The page round the phone. Every colour, text size and space is one of the design's own names. */
+body { margin: 0; background: var(--page); }
+.page { overflow-x: clip; }
+.page a:not(.button) { color: var(--blue-text); text-decoration: underline; text-underline-offset: 4px; }
+.app h2[tabindex="-1"] { outline: 0; }
+.part .table :is(th, td) { padding-inline: var(--space-4); }
+.part .table tbody th { font: var(--text-body); font-weight: var(--weight-bold); }
+.page .small { font: var(--text-small); color: var(--ink-quiet); }
+.whole { white-space: nowrap; }
+.links { display: flex; flex-wrap: wrap; gap: 0 var(--space-24); }
+.links > .button { padding: 0; }
+
+/* The first thing you see: one sentence, three shelves, the phone */
+.say { padding: calc(var(--safe-top) + var(--space-24)) var(--space-16) 0; }
+.say > h1 { font: var(--text-title); text-wrap: balance; }
+.say > p { margin: var(--space-16) 0 var(--space-24); }
+.say > .tabs { margin: 0 calc(-1 * var(--space-16)); }
+#phone { --screen-height: min(806px, 100svh); --safe-top: 0px; --safe-bottom: 0px; }
+#phone .screen > .photo { background: var(--wall); }
+#phone .screen > .photo[data-whole] { background: var(--beside); }
+/* On a real phone the page itself scrolls, so the staff list shows every row instead of scrolling inside the page */
+@media (max-width: 899px) {
+  #phone .screen:has(> .list .row) { height: auto; }
+  #phone .screen:has(> .list .row) > .photo { flex: none; }
+  #phone .screen > .list:has(.row) { flex: none; min-height: 0; overflow: visible; }
+}
+.app .band > .photo > img { object-position: 50% 24%; }
+.scene { position: absolute; }
+.scene > img { position: absolute; left: 0; width: 100%; }
+.why { margin: var(--space-4) 0 var(--space-16) !important; font: var(--text-strong); }
+.foot { margin-top: var(--space-8); text-align: center; }
+.wide > div { max-width: 1240px; margin: 0 auto; }
+@container app (max-width: 899px) { .edge.wide { padding-block: var(--space-16) var(--space-24); background: var(--tray); color: var(--ink); } .edge.wide h2 { font: var(--text-strong); } }
+.wide h2 { font: var(--text-title); }
+.wide p { max-width: 62ch; margin-top: var(--space-4); font: var(--text-small); }
+
+/* Each part: a picture, the shelf edge under it, then the words */
+.part { margin-top: var(--space-32); }
+.part > .photo > img { position: static; display: block; height: auto; }
+.part > .pad { display: grid; gap: var(--space-16); padding-block: var(--space-24); }
+.part h3 { font: var(--text-strong); }
+.part > .pad > p + h3 { margin-top: var(--space-8); }
+.part > .pad > h3 + p { margin-top: calc(-1 * var(--space-8)); }
+.rail { display: grid; list-style: none; }
+.rail > li { display: flex; gap: var(--space-16); padding: 0 0 var(--space-24); }
+.rail > li > b { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: var(--corner); box-shadow: inset 0 0 0 3px var(--blue-text); color: var(--blue-text); }
+.wall { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-8); padding: var(--space-12) var(--space-12); }
+.bit { position: relative; aspect-ratio: 1; }
+.bit > img { display: block; width: 100%; height: 100%; }
+.bit > .box { inset: 0; }
+.credits { margin-top: var(--space-32); padding: var(--space-24) var(--space-16) calc(var(--space-32) + var(--safe-bottom)); background: var(--tray); font: var(--text-small); }
+.credits > * + p { margin-top: var(--space-12); }
+.credits > h2 { font: var(--text-strong); }
+.credits > ul { margin: var(--space-12) 0 0; padding: 0; list-style: none; }
+.credits > ul > li + li { margin-top: var(--space-8); }
+.credits > ul + h2 { margin-top: var(--space-24); }
+
+@container app (min-width: 600px) { .part .table.two .number { padding-left: var(--space-16); } }  /* room between the two readers */
+/* On a phone a table is rows: the pack first, then its numbers side by side, each under its name */
+@container app (max-width: 599px) {
+  .table, .table tbody { display: block; }
+  .table thead { display: none; }
+  .table tr { display: flex; flex-wrap: wrap; gap: 0 var(--space-12); padding: var(--space-12) 0 var(--space-16); border-top: 1px solid var(--line); }
+  .table tr > * { padding: 0; border: 0; }
+  .table tbody tr:hover > * { background: none; }  /* a tap must not light up a row in pieces */
+  .table tr > th { flex: 1 0 100%; margin-bottom: var(--space-4); }
+  .table tr > td.number { flex: 1 1 0; text-align: left; font: var(--text-strong); }
+  .table td::before { content: attr(data-name); display: block; font: var(--text-small); color: var(--ink-quiet); }
+}
+
+/* On a laptop: words on the left and the phone on the right, then each part's picture on the left and its words on the right */
+@container app (min-width: 900px) {
+  .top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 72px; align-items: center; max-width: 1240px; margin: 0 auto; padding: var(--space-32) var(--space-32) 0; }
+  .say { padding: 0; }
+  .say > h1 { font: var(--text-scan); }
+  .say > p { max-width: 46ch; }
+  .say > .tabs { margin: 0; max-width: 520px; }
+  .hand { width: 414px; padding: 12px 12px 0; border-radius: 30px 30px 0 0; background: var(--photo-empty); }
+  .hand > .app { overflow: hidden; border-radius: 18px 18px 0 0; }
+  #phone { --screen-height: clamp(620px, 100vh - 104px, 806px); }
+  .wide { padding-inline: var(--space-32); }
+  .wide > div { max-width: 1176px; }
+  .part { display: grid; grid-template: auto 1fr / minmax(0, 1fr) 430px; max-width: 1240px; margin: 72px auto 0; padding: 0 var(--space-32); }
+  .part > .photo { grid-area: 1 / 1 / 3 / 2; min-height: 560px; }
+  .part > .photo:not(.wall) > img { position: absolute; height: 100%; object-fit: cover; object-position: 50% 50%; }
+  .part > .photo.follow { align-self: start; position: sticky; top: 0; height: 100vh; max-height: 860px; }  /* stays in view beside long words */
+  .part > .edge { grid-area: 1 / 2; }
+  .part > .pad { grid-area: 2 / 2; align-content: start; }
+  .part > .photo.whole { background: #1F1F1F; }  /* the picture's own colour, so it has no edges */
+  .part > .photo.whole > img { object-fit: contain; }
+  .wall { align-content: start; padding: var(--space-24); }
+  .credits { margin-top: 72px; padding-inline: max(var(--space-32), calc((100% - 1176px) / 2)); }
+  .credits > p { max-width: 80ch; }
+}

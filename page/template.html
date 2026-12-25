@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Supermarket Expiry Scanner</title>
+<meta name="claude:search" content="A working model of a phone app for shop staff. One photo of a shelf finds the packs that are past their date. Press Scan on three made-up shelves to see a box round each pack: red to take off, green to leave, orange to check by hand. Below it: the problem, the test results, and what the app cannot do.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&display=swap">
+<style>
+{{TOKENS}}
+{{PARTS}}
+{{PAGE_CSS}}
+</style>
+</head>
+<body>
+{{ICONS}}
+<div class="app page" data-theme="light" id="page">
+<main>
+
+
+<header class="top">
+  <div class="say">
+    <h1>{{BEST}}</h1>
+    <p>Red means take it off the shelf. Green means leave it. Orange means check it by hand, because the app can't see the date or isn't sure of it.</p>
+    <div class="tabs" role="tablist" aria-label="Choose a shelf">
+      <button type="button" class="tab" role="tab" id="tab-1" aria-controls="phone" aria-selected="true">Shelf 1</button>
+      <button type="button" class="tab" role="tab" id="tab-2" aria-controls="phone" aria-selected="false" tabindex="-1">Shelf 2</button>
+      <button type="button" class="tab" role="tab" id="tab-3" aria-controls="phone" aria-selected="false" tabindex="-1">Shelf 3</button>
+    </div>
+  </div>
+  <div class="hand"><div class="app" data-theme="light" id="phone" role="tabpanel" aria-labelledby="tab-1"><div class="screen"></div></div></div>
+</header>
+<div class="edge wide"><div>
+  <h2>Three shelves to try</h2>
+  <p>They are three of the 20 shelves in my final test. The results were worked out earlier and saved in this page. The shelves are made up, from photos of real packs. Today is set to {{TODAY}}, because the packs are a few years old.</p>
+</div></div>
+
+<section class="part">
+  <div class="photo"><img src="{{PICTURE_FRIDGE}}" alt="A tall shop fridge packed with bottles of milk, juice and butter"></div>
+  <div class="edge"><h2>132 dates in one fridge</h2><p>Counting only the packs at the front</p></div>
+  <div class="pad">
+    <p>Someone in the shop has to check the date on every pack by hand. Asda was fined £1.93 million across five cases for food past its <span class="whole">use-by</span> date. It has since changed how it checks dates.</p>
+    <p class="small">Read about each case:</p>
+    <p class="links">
+      <a class="button" data-kind="link" href="https://localgovernmentlawyer.co.uk/58891-supermarket-giant-handed-250k-fine-following-trading-standards-investigation-by-council-into-food-beyond-use-by-date">Derby</a>
+      <a class="button" data-kind="link" href="https://www.cornwall.gov.uk/council-news/communities-and-housing/asda-fined-410-000-for-selling-out-of-date-food-at-stores-in-cornwall">Cornwall</a>
+      <a class="button" data-kind="link" href="https://www.itv.com/news/wales/2025-07-16/asda-fined-for-selling-out-of-date-food-in-cardiff">Cardiff</a>
+      <a class="button" data-kind="link" href="https://www.foodmanufacture.co.uk/Article/2025/10/02/asda-fined-130k-for-selling-food-past-use-by-date">Knowsley</a>
+      <a class="button" data-kind="link" href="https://www.barnsley.gov.uk/news/local-supermarket-ordered-to-pay-500-000-fine-for-food-safety-offences">Barnsley</a>
+    </p>
+  </div>
+</section>
+
+<section class="part">
+  <div class="photo wall" id="wall" role="img"></div>
+  <div class="edge"><h2>{{WORKS}}</h2><p>{{WORKS_ON}}</p></div>
+  <div class="pad">
+    <p>The worst mistake is a green box on food that is out of date, so I count that first.</p>
+    <table class="table">
+      <thead><tr><th scope="col">Packs</th><th scope="col" class="number">Red</th><th scope="col" class="number">Green</th><th scope="col" class="number">Orange</th><th scope="col" class="number whole">No box</th></tr></thead>
+      <tbody>{{TABLE}}</tbody>
+    </table>
+    <p>{{SCORE}}</p>
+    <p>{{ALSO}}</p>
+    <p>These shelves are made up: I cut real packs out of photos and stood them on a drawn shelf.</p>
+    <h3>Does it save time?</h3>
+    <p>I timed myself on shelves I hadn't seen before.</p>
+    <table class="table two">
+      <thead><tr><th scope="col">Shelves of six packs</th><th scope="col" class="number whole">By eye</th><th scope="col" class="number whole">With the boxes</th></tr></thead>
+      <tbody>{{TIMED}}</tbody>
+    </table>
+    <p>{{TIME}}</p>
+  </div>
+</section>
+
+<section class="part">
+  <div class="photo follow"><img style="object-position: 34% 50%" src="{{PICTURE_DATE}}" alt="A date printed in small dots on a pack"></div>
+  <div class="edge"><h2>My pick for a shop: Azure</h2><p>Two date readers on the same 100 photos</p></div>
+  <div class="pad">
+    <table class="table two">
+      <thead><tr><th scope="col">Dates</th><th scope="col" class="number whole">Florence-2</th><th scope="col" class="number">Azure</th></tr></thead>
+      <tbody>{{TOOLS}}</tbody>
+    </table>
+    <p>It was a first try for both, judged by the same rules. They missed different dates. Most that only Florence-2 read were printed in small dots. Most that only Azure read were in plain print.</p>
+    <p>Florence-2 works on the shop's own computer, so no photo leaves the shop. Its time includes finding the pack.</p>
+    <p>Azure Document Intelligence works in the cloud. In my test the photos went to a data centre in Germany, which deletes them after 24 hours. On the free plan, one photo in five took 20 seconds or longer. One photo of a whole shelf is enough for it, so 100 shelves cost 11p.</p>
+    <p>Azure only reads. In the app, Florence-2 finds the packs and Azure reads their dates.</p>
+    <p>I would pick Azure. It is the more mainstream of the two: a well-known service that many businesses already use. In my test it was also the faster one, and it read no date wrong.</p>
+  </div>
+</section>
+
+<section class="part">
+  <div class="photo whole follow"><img src="{{PICTURE_ALERT}}" alt="Four messages in Teams: Shelf check missed: Yoghurt. It was due at 07:00. Ready meals, due at 14:00. Pizza, due at 14:00. Milk, due at 18:00."></div>
+  <div class="edge"><h2>How a shop would start</h2><p>Five steps</p></div>
+  <div class="pad">
+    <p>A shop keeps its shelf checks in a list. If one is missed, the manager gets a message in Teams. These four are from my test, with a made-up list.</p>
+    <p>I think staff would use the app because it's new and convenient, and people like tools that save them time.</p>
+    <ol class="rail">
+      <li><b>1</b><div><h3>Ask the staff</h3><p>I would ask how they check dates now, and which part takes them longest.</p></div></li>
+      <li><b>2</b><div><h3>Plan it with them</h3><p>We would agree which shelves to photograph, and when. It works best where the date faces the front.</p></div></li>
+      <li><b>3</b><div><h3>Start with one shelf</h3><p>We would start with the milk shelf for two weeks, and check it by hand as well. That shows what the app misses.</p></div></li>
+      <li><b>4</b><div><h3>Count what it finds</h3><p>I would count the out-of-date packs the app finds, out of all the out-of-date packs on the shelf.</p></div></li>
+      <li><b>5</b><div><h3>Keep checking it</h3><p>Once a week, someone would check a scanned shelf by hand and compare it with the app.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="part">
+  <div class="photo follow"><img src="{{PICTURE_FAR}}" alt="A practice shelf photographed from too far away. Only the middle is bright: that part should fill the photo"></div>
+  <div class="edge"><h2>What it cannot do</h2><p>From this far, it asks staff to move closer</p></div>
+  <div class="pad limits">
+    <h3>What it is for</h3>
+    <p>Shop staff, checking shelves where the date is on the front of the pack, starting with milk. It tells staff where to look. A person still takes the food off the shelf.</p>
+    <h3>Where it fails</h3>
+    <p>It can't read what the camera can't see. I tried an early version on three photos of real shop shelves, taken from too far away for dates. It asked staff to check 225 of 296 packs by hand and put no box on 70. In one of those photos a person can still read 19 milk dates, and the app read none of them.</p>
+    <p>That is why the app now asks staff to move closer, and closer still for milk, which prints its date smaller than most food. From that close, I have only tested milk with made-up dates.</p>
+    <p>Seen from closer by, 49 of the 50 milk packs in one shop fridge got a good box of their own. In piles, and behind glass doors, the app still misses packs. If a pack has no box, check it by hand.</p>
+    <p>Only the front pack in each row is in the photo. A faint or dotted date can be missed, or misread. If another pack hides part of a date, the app asks staff to check. It also asks if a date can be read two ways: 24/10/21 could be 24 October 2021 or 21 October 2024. It treats every date as a use-by date. It needs the internet, because Azure reads the dates in the cloud.</p>
+    <p>A bad photo means more checks by hand. I made 20 practice photos shaky, blurred, dark, taken from the side or lit by a lamp. None of the 52 out-of-date packs turned green on the test day, but about 1 pack in 3 came out orange. A lamp can also hide exactly the day in a date. Then the app sees only a month, and old food can look fine until that month ends. This could happen to 2 of the 22 packs under the lamp.</p>
+    <h3>How I tested it</h3>
+    <p>{{TESTED}}</p>
+    <p>{{SMALL}}</p>
+    <h3>What comes next</h3>
+    <p>A close-up test in a real shop. My main results come from made-up shelves, so real ones still have to prove them.</p>
+    <p>Similar tools exist.</p>
+  </div>
+</section>
+
+<footer class="credits">
+  <h2>Built with</h2>
+  <ul>
+    <li>Florence-2 finds the packs.</li>
+    <li>Azure Document Intelligence reads the dates.</li>
+    <li>Power Automate looks for missed checks in an Excel list, and Teams tells the manager.</li>
+    <li>Python runs the tool, the tests and the marking.</li>
+    <li>Claude Code wrote the code with me.</li>
+  </ul>
+  <h2>Pictures</h2>
+  <p>The packs come from photos by Seker and Ahn at KIST, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. I cut them out and stood them on a drawn shelf. Their paper is <a href="https://felizang.github.io/expdate/">A generalized framework for recognition of expiration dates on product packages</a>.</p>
+  <p>The fridge is <a href="https://commons.wikimedia.org/wiki/File:Juice_and_dairy_section_-_M%26S_Simply_Food,_Brighton_Station.jpg">Juice and dairy section, M&amp;S Simply Food, Brighton Station</a> by Andy Li, free for any use. It is one of the three shop photos I tried the app on.</p>
+</footer>
+
+</main>
+</div>
+<script type="application/json" id="shelves">{{SHELVES}}</script>
+<script type="application/json" id="caught">{{WALL}}</script>
+<script type="module">
+{{PHOTO_JS}}
+{{APP_JS}}
+</script>
+</body>
+</html>

@@ -1,0 +1,1202 @@
+[
+ {
+  "name": "fair_01",
+  "rows": [
+   [
+    {
+     "behind": "test_00002",
+     "hide": "low",
+     "label": {
+      "expiry": "2021-05-16",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "16/05/21"
+       ]
+      ],
+      "dots": false,
+      "tall": 42,
+      "font": "Arial Narrow Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       30,
+       40,
+       110
+      ],
+      "ink": [
+       246,
+       246,
+       240
+      ]
+     },
+     "front": "test_00184",
+     "x": 188,
+     "down": 27
+    },
+    {
+     "behind": "test_00350",
+     "hide": "year",
+     "label": {
+      "expiry": "2021-03-25",
+      "lines": [
+       [
+        "date",
+        "USE BY 25/03/2021"
+       ]
+      ],
+      "dots": true,
+      "tall": 33,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00148",
+     "x": 547,
+     "down": 22
+    }
+   ],
+   [
+    {
+     "behind": "test_00172",
+     "hide": "year",
+     "label": {
+      "expiry": "2021-03-14",
+      "lines": [
+       [
+        "date",
+        "BEST BEFORE 14 MAR 2021"
+       ]
+      ],
+      "dots": false,
+      "tall": 38,
+      "font": "DIN Condensed Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       250,
+       226,
+       120
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00586",
+     "x": 647,
+     "down": 22
+    },
+    {
+     "behind": "test_00236",
+     "hide": "year",
+     "label": {
+      "expiry": "2021-02-16",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "16 FEB 2021"
+       ]
+      ],
+      "dots": false,
+      "tall": 44,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       250,
+       226,
+       120
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00173",
+     "x": 700,
+     "down": 22
+    }
+   ]
+  ]
+ },
+ {
+  "name": "fair_02",
+  "rows": [
+   [
+    {
+     "behind": "test_00620",
+     "hide": "card",
+     "label": {
+      "expiry": "2021-06-02",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "02/06/2021"
+       ]
+      ],
+      "dots": true,
+      "tall": 33,
+      "font": "Courier New Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": null,
+     "card": [
+      9,
+      744,
+      455
+     ]
+    },
+    {
+     "behind": "test_00190",
+     "hide": "card",
+     "label": {
+      "expiry": "2020-11-08",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "08/11/20"
+       ]
+      ],
+      "dots": false,
+      "tall": 37,
+      "font": "Courier New Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": null,
+     "card": [
+      395,
+      109,
+      796
+     ]
+    }
+   ],
+   [
+    {
+     "behind": "test_00476",
+     "hide": "day",
+     "label": {
+      "expiry": "2021-10-16",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "16 OCT 2021"
+       ]
+      ],
+      "dots": false,
+      "tall": 36,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       30,
+       40,
+       110
+      ],
+      "ink": [
+       246,
+       246,
+       240
+      ]
+     },
+     "front": "test_00191",
+     "x": -895,
+     "down": 22
+    },
+    {
+     "behind": "test_00397",
+     "hide": "low",
+     "label": {
+      "expiry": "2021-10-01",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "01 OCT"
+       ]
+      ],
+      "dots": false,
+      "tall": 43,
+      "font": "Courier New Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00328",
+     "x": -358,
+     "down": 47
+    }
+   ]
+  ]
+ },
+ {
+  "name": "fair_03",
+  "rows": [
+   [
+    {
+     "behind": "test_00048",
+     "hide": "day",
+     "label": {
+      "expiry": "2021-10-16",
+      "lines": [
+       [
+        "date",
+        "BEST BEFORE 16 OCT 2021"
+       ]
+      ],
+      "dots": false,
+      "tall": 40,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       252,
+       252,
+       250
+      ],
+      "ink": [
+       38,
+       44,
+       92
+      ]
+     },
+     "front": "test_00116",
+     "x": -2,
+     "down": 22
+    },
+    {
+     "behind": "test_00621",
+     "hide": "card",
+     "label": {
+      "expiry": "2020-06-20",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "20.06.2020"
+       ]
+      ],
+      "dots": false,
+      "tall": 41,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       30,
+       40,
+       110
+      ],
+      "ink": [
+       246,
+       246,
+       240
+      ]
+     },
+     "front": null,
+     "card": [
+      206,
+      1013,
+      537
+     ]
+    }
+   ],
+   [
+    {
+     "behind": "test_00370",
+     "hide": "card",
+     "label": {
+      "expiry": "2021-09-13",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "13 SEP"
+       ]
+      ],
+      "dots": false,
+      "tall": 41,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       250,
+       226,
+       120
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": null,
+     "card": [
+      -27,
+      809,
+      277
+     ]
+    },
+    {
+     "behind": "test_00387",
+     "hide": "day",
+     "label": {
+      "expiry": "2021-10-16",
+      "lines": [
+       [
+        "text",
+        "BEST BEFORE"
+       ],
+       [
+        "date",
+        "16.10.21"
+       ]
+      ],
+      "dots": false,
+      "tall": 41,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       252,
+       252,
+       250
+      ],
+      "ink": [
+       38,
+       44,
+       92
+      ]
+     },
+     "front": "test_00577",
+     "x": -385,
+     "down": 22
+    }
+   ]
+  ]
+ },
+ {
+  "name": "fair_04",
+  "rows": [
+   [
+    {
+     "behind": "test_00489",
+     "hide": "year",
+     "label": {
+      "expiry": "2021-03-20",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "20 MAR 2021"
+       ]
+      ],
+      "dots": true,
+      "tall": 31,
+      "font": "Arial Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       30,
+       40,
+       110
+      ],
+      "ink": [
+       246,
+       246,
+       240
+      ]
+     },
+     "front": "test_00566",
+     "x": 411,
+     "down": 22
+    },
+    {
+     "behind": "test_00604",
+     "hide": "day",
+     "label": {
+      "expiry": "2021-10-16",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "16.10.21"
+       ]
+      ],
+      "dots": false,
+      "tall": 38,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       30,
+       40,
+       110
+      ],
+      "ink": [
+       246,
+       246,
+       240
+      ]
+     },
+     "front": "test_00043",
+     "x": -591,
+     "down": 22
+    }
+   ],
+   [
+    {
+     "behind": "test_00007",
+     "hide": "day",
+     "label": {
+      "expiry": "2021-10-19",
+      "lines": [
+       [
+        "text",
+        "BEST BEFORE"
+       ],
+       [
+        "date",
+        "19/10/2021"
+       ]
+      ],
+      "dots": false,
+      "tall": 41,
+      "font": "DIN Condensed Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       250,
+       226,
+       120
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00263",
+     "x": -404,
+     "down": 22
+    },
+    {
+     "behind": "test_00590",
+     "hide": "year",
+     "label": {
+      "expiry": "2021-03-28",
+      "lines": [
+       [
+        "date",
+        "BEST BEFORE 28 MAR 21"
+       ]
+      ],
+      "dots": false,
+      "tall": 42,
+      "font": "Arial Narrow Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       30,
+       40,
+       110
+      ],
+      "ink": [
+       246,
+       246,
+       240
+      ]
+     },
+     "front": "test_00398",
+     "x": 575,
+     "down": 22
+    }
+   ]
+  ]
+ },
+ {
+  "name": "fair_05",
+  "rows": [
+   [
+    {
+     "behind": "test_00583",
+     "hide": "day",
+     "label": {
+      "expiry": "2021-10-11",
+      "lines": [
+       [
+        "date",
+        "USE BY 11 OCT 2021"
+       ]
+      ],
+      "dots": false,
+      "tall": 42,
+      "font": "Courier New Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00648",
+     "x": -528,
+     "down": 22
+    },
+    {
+     "behind": "test_00626",
+     "hide": "day",
+     "label": {
+      "expiry": "2021-10-10",
+      "lines": [
+       [
+        "date",
+        "USE BY 10 OCT 2021"
+       ]
+      ],
+      "dots": false,
+      "tall": 44,
+      "font": "Arial Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00469",
+     "x": -387,
+     "down": 22
+    }
+   ],
+   [
+    {
+     "behind": "test_00466",
+     "hide": "low",
+     "label": {
+      "expiry": "2021-01-04",
+      "lines": [
+       [
+        "date",
+        "USE BY 04/01/2021"
+       ]
+      ],
+      "dots": false,
+      "tall": 46,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00140",
+     "x": -128,
+     "down": 47
+    },
+    {
+     "behind": "test_00663",
+     "hide": "year",
+     "label": {
+      "expiry": "2021-03-27",
+      "lines": [
+       [
+        "date",
+        "BEST BEFORE 27 MAR 21"
+       ]
+      ],
+      "dots": false,
+      "tall": 43,
+      "font": "Arial Narrow Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       252,
+       252,
+       250
+      ],
+      "ink": [
+       38,
+       44,
+       92
+      ]
+     },
+     "front": "test_00386",
+     "x": 781,
+     "down": 22
+    }
+   ]
+  ]
+ },
+ {
+  "name": "fair_06",
+  "rows": [
+   [
+    {
+     "behind": "test_00567",
+     "hide": "card",
+     "label": {
+      "expiry": "2020-07-26",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "26/07/2020"
+       ]
+      ],
+      "dots": true,
+      "tall": 30,
+      "font": "DIN Condensed Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       250,
+       226,
+       120
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": null,
+     "card": [
+      433,
+      424,
+      773
+     ]
+    },
+    {
+     "behind": "test_00612",
+     "hide": "day",
+     "label": {
+      "expiry": "2021-10-11",
+      "lines": [
+       [
+        "date",
+        "USE BY 11.10.21"
+       ]
+      ],
+      "dots": false,
+      "tall": 38,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00427",
+     "x": -479,
+     "down": 22
+    }
+   ],
+   [
+    {
+     "behind": "test_00354",
+     "hide": "card",
+     "label": {
+      "expiry": "2020-11-09",
+      "lines": [
+       [
+        "text",
+        "BEST BEFORE"
+       ],
+       [
+        "date",
+        "09 NOV 20"
+       ]
+      ],
+      "dots": false,
+      "tall": 30,
+      "font": "DIN Condensed Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       250,
+       226,
+       120
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": null,
+     "card": [
+      105,
+      350,
+      390
+     ]
+    },
+    {
+     "behind": "test_00207",
+     "hide": "card",
+     "label": {
+      "expiry": "2020-05-16",
+      "lines": [
+       [
+        "text",
+        "BEST BEFORE"
+       ],
+       [
+        "date",
+        "16 MAY 2020"
+       ]
+      ],
+      "dots": true,
+      "tall": 45,
+      "font": "Arial Narrow Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       250,
+       226,
+       120
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": null,
+     "card": [
+      400,
+      182,
+      991
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "fair_07",
+  "rows": [
+   [
+    {
+     "behind": "test_00653",
+     "hide": "low",
+     "label": {
+      "expiry": "2021-07-10",
+      "lines": [
+       [
+        "date",
+        "USE BY 10/07/21"
+       ]
+      ],
+      "dots": false,
+      "tall": 30,
+      "font": "Arial Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       252,
+       252,
+       250
+      ],
+      "ink": [
+       38,
+       44,
+       92
+      ]
+     },
+     "front": "test_00085",
+     "x": -212,
+     "down": 67
+    },
+    {
+     "behind": "test_00003",
+     "hide": "year",
+     "label": {
+      "expiry": "2021-01-27",
+      "lines": [
+       [
+        "text",
+        "BEST BEFORE"
+       ],
+       [
+        "date",
+        "27 JAN 2021"
+       ]
+      ],
+      "dots": false,
+      "tall": 40,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       252,
+       252,
+       250
+      ],
+      "ink": [
+       38,
+       44,
+       92
+      ]
+     },
+     "front": "test_00090",
+     "x": 590,
+     "down": 22
+    }
+   ],
+   [
+    {
+     "behind": "test_00318",
+     "hide": "low",
+     "label": {
+      "expiry": "2020-12-18",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "18 DEC 20"
+       ]
+      ],
+      "dots": false,
+      "tall": 46,
+      "font": "Arial Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       250,
+       226,
+       120
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00362",
+     "x": -249,
+     "down": 69
+    },
+    {
+     "behind": "test_00202",
+     "hide": "year",
+     "label": {
+      "expiry": "2021-03-12",
+      "lines": [
+       [
+        "date",
+        "USE BY 12 MAR 21"
+       ]
+      ],
+      "dots": false,
+      "tall": 38,
+      "font": "Arial Narrow Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       250,
+       226,
+       120
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00645",
+     "x": 664,
+     "down": 22
+    }
+   ]
+  ]
+ },
+ {
+  "name": "fair_08",
+  "rows": [
+   [
+    {
+     "behind": "test_00443",
+     "hide": "low",
+     "label": {
+      "expiry": "2020-12-01",
+      "lines": [
+       [
+        "date",
+        "BEST BEFORE 01.12.2020"
+       ]
+      ],
+      "dots": false,
+      "tall": 41,
+      "font": "Arial Narrow Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       252,
+       252,
+       250
+      ],
+      "ink": [
+       38,
+       44,
+       92
+      ]
+     },
+     "front": "test_00656",
+     "x": 340,
+     "down": 34
+    },
+    {
+     "behind": "test_00258",
+     "hide": "low",
+     "label": {
+      "expiry": "2020-11-23",
+      "lines": [
+       [
+        "text",
+        "BEST BEFORE"
+       ],
+       [
+        "date",
+        "23 NOV 20"
+       ]
+      ],
+      "dots": true,
+      "tall": 35,
+      "font": "Arial Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       30,
+       40,
+       110
+      ],
+      "ink": [
+       246,
+       246,
+       240
+      ]
+     },
+     "front": "test_00464",
+     "x": -267,
+     "down": 48
+    }
+   ],
+   [
+    {
+     "behind": "test_00603",
+     "hide": "low",
+     "label": {
+      "expiry": "2020-11-20",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "20/11/2020"
+       ]
+      ],
+      "dots": true,
+      "tall": 42,
+      "font": "Arial.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": "test_00251",
+     "x": 176,
+     "down": 63
+    },
+    {
+     "behind": "test_00037",
+     "hide": "card",
+     "label": {
+      "expiry": "2020-06-01",
+      "lines": [
+       [
+        "text",
+        "USE BY"
+       ],
+       [
+        "date",
+        "01 JUN 2020"
+       ]
+      ],
+      "dots": false,
+      "tall": 42,
+      "font": "Arial Bold.ttf",
+      "left": true,
+      "turn": 0,
+      "blur": 0.7,
+      "paper": [
+       247,
+       246,
+       242
+      ],
+      "ink": [
+       24,
+       24,
+       26
+      ]
+     },
+     "front": null,
+     "card": [
+      101,
+      630,
+      645
+     ]
+    }
+   ]
+  ]
+ }
+]
